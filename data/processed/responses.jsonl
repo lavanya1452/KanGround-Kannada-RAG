@@ -1,0 +1,382 @@
+{"rid": "A000_sup", "qid": "A000", "text": "ಮೈಸೂರು ಅರಮನೆಯ ನಿರ್ಮಾಣವು 1912ರಲ್ಲಿ ಮುಗಿಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A000_ext", "qid": "A000", "text": "ಈ ಅರಮನೆಯ ನಿರ್ಮಾಣ ಪ್ರಾರಂಭಿಸಿದ್ದು 1897 ರಲ್ಲಿ; ನಿರ್ಮಾಣ 1912 ರಲ್ಲಿ ಮುಗಿಯಿತು.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A000_sub", "qid": "A000", "text": "ಮೈಸೂರು ಅರಮನೆಯ ನಿರ್ಮಾಣವು 1921ರಲ್ಲಿ ಮುಗಿಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A000_add", "qid": "A000", "text": "ಮೈಸೂರು ಅರಮನೆಯ ನಿರ್ಮಾಣವು 1912ರಲ್ಲಿ ಮುಗಿಯಿತು. ಬಾದಾಮಿ ಚಾಲುಕ್ಯರ ಸಾಮ್ರಾಜ್ಯ ಕ್ರಿ.ಶ. 753ರಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A001_sup", "qid": "A001", "text": "ಅರಮನೆಯ ನಿರ್ಮಾಣ ಕಾರ್ಯ 1897ರಲ್ಲಿ ಪ್ರಾರಂಭವಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A001_ext", "qid": "A001", "text": "ಈ ಅರಮನೆಯ ನಿರ್ಮಾಣ ಪ್ರಾರಂಭಿಸಿದ್ದು 1897 ರಲ್ಲಿ; ನಿರ್ಮಾಣ 1912 ರಲ್ಲಿ ಮುಗಿಯಿತು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A001_sub", "qid": "A001", "text": "ಅರಮನೆಯ ನಿರ್ಮಾಣ ಕಾರ್ಯ 1887ರಲ್ಲಿ ಪ್ರಾರಂಭವಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A001_add", "qid": "A001", "text": "ಅರಮನೆಯ ನಿರ್ಮಾಣ ಕಾರ್ಯ 1897ರಲ್ಲಿ ಪ್ರಾರಂಭವಾಯಿತು. ಸಂಗಮದಲ್ಲಿ ಉತ್ತರ ಕಾವೇರಿ, ದಕ್ಷಿಣ ಕಾವೇರಿ ಮತ್ತು ಲೋಕಪಾವನಿ ನದಿಗಳು ಕೂಡುತ್ತವೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A002_sup", "qid": "A002", "text": "ರಾಜಕುಮಾರಿ ಜಯಲಕ್ಷಮ್ಮಣ್ಣಿ ಅವರ ಮದುವೆಯ ಸಂದರ್ಭದಲ್ಲಿ ಬೆಂಕಿ ಬಿದ್ದು ಅರಮನೆ ನಾಶವಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A002_ext", "qid": "A002", "text": "ಈ ಅರಮನೆ ಸಹ 1897 ರಲ್ಲಿ ರಾಜಕುಮಾರಿ ಜಯಲಕ್ಷಮ್ಮಣ್ಣಿ ಅವರ ಮದುವೆಯ ಸಂದರ್ಭದಲ್ಲಿ ಬೆಂಕಿ ಬಿದ್ದು ನಾಶವಾಯಿತು.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A002_sub", "qid": "A002", "text": "ರಾಜಕುಮಾರಿ ಕೆಂಪನಂಜಮ್ಮಣ್ಣಿ ಅವರ ಮದುವೆಯ ಸಂದರ್ಭದಲ್ಲಿ ಬೆಂಕಿ ಬಿದ್ದು ಅರಮನೆ ನಾಶವಾಯಿತು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A002_add", "qid": "A002", "text": "ರಾಜಕುಮಾರಿ ಜಯಲಕ್ಷಮ್ಮಣ್ಣಿ ಅವರ ಮದುವೆಯ ಸಂದರ್ಭದಲ್ಲಿ ಬೆಂಕಿ ಬಿದ್ದು ಅರಮನೆ ನಾಶವಾಯಿತು. ಆನೆಗುಂದಿ ಹಂಪಿಯಿಂದ 10 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿ ತುಂಗಭದ್ರಾ ನದಿಯ ಉತ್ತರ ದಡದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A003_sup", "qid": "A003", "text": "ಬ್ರಿಟಿಷ್ ಇಂಜಿನಿಯರ್ ಹೆನ್ರಿ ಇರ್ವಿನ್ ಅವರನ್ನು ಅರಮನೆ ಕಟ್ಟಲು ನೇಮಿಸಲಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A003_ext", "qid": "A003", "text": "ಆಗ ಮೈಸೂರು ಮಹಾರಾಣಿಯವರಾಗಿದ್ದ ಕೆಂಪನಂಜಮ್ಮಣ್ಣಿ ವಾಣಿವಿಲಾಸ ಸನ್ನಿಧಾನ ಇನ್ನೊಂದು ಅರಮನೆಯನ್ನು ಕಟ್ಟಲು ಬ್ರಿಟಿಷ್ ಇಂಜಿನಿಯರ್ ಹೆನ್ರಿ ಇರ್ವಿನ್ ಅವರನ್ನು ನೇಮಿಸಿದರು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A003_sub", "qid": "A003", "text": "ಬ್ರಿಟಿಷ್ ಇಂಜಿನಿಯರ್ ರಾಬರ್ಟ್ ಚಿಸೋಲ್ಮ್ ಅವರನ್ನು ಅರಮನೆ ಕಟ್ಟಲು ನೇಮಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A003_add", "qid": "A003", "text": "ಬ್ರಿಟಿಷ್ ಇಂಜಿನಿಯರ್ ಹೆನ್ರಿ ಇರ್ವಿನ್ ಅವರನ್ನು ಅರಮನೆ ಕಟ್ಟಲು ನೇಮಿಸಲಾಯಿತು. ದೇವಾಲಯದಲ್ಲಿ ಒಟ್ಟು 48 ಕಂಬಗಳಿದ್ದು ಎಲ್ಲವೂ ವಿಶಿಷ್ಟ ಕೆತ್ತನೆ ಹೊಂದಿವೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A004_sup", "qid": "A004", "text": "ಅರಮನೆಯ ವಾಸ್ತುಕಲೆಯನ್ನು ಇಂಡೋ-ಸರಾಸೆನಿಕ್ ಶೈಲಿ ಎಂದು ವರ್ಣಿಸಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A004_ext", "qid": "A004", "text": "ಅರಮನೆಯ ವಾಸ್ತುಕಲೆಯ ಶೈಲಿಯನ್ನು ಸಾಮಾನ್ಯವಾಗಿ \"ಇಂಡೋ-ಸರಾಸೆನಿಕ್\" ಶೈಲಿ ಎಂದು ವರ್ಣಿಸಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A004_sub", "qid": "A004", "text": "ಅರಮನೆಯ ವಾಸ್ತುಕಲೆಯನ್ನು ದ್ರಾವಿಡ ಶೈಲಿ ಎಂದು ವರ್ಣಿಸಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A004_add", "qid": "A004", "text": "ಅರಮನೆಯ ವಾಸ್ತುಕಲೆಯನ್ನು ಇಂಡೋ-ಸರಾಸೆನಿಕ್ ಶೈಲಿ ಎಂದು ವರ್ಣಿಸಲಾಗುತ್ತದೆ. ಬೇಲೂರು ಮಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಸುಮಾರು 130 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A005_sup", "qid": "A005", "text": "ಅರಮನೆಯ ಆವರಣದಲ್ಲಿ 12 ದೇವಸ್ಥಾನಗಳಿವೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A005_ext", "qid": "A005", "text": "ಅರಮನೆಯ ಆವರಣದಲ್ಲಿ 12 ದೇವಸ್ಥಾನಗಳಿವೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A005_sub", "qid": "A005", "text": "ಅರಮನೆಯ ಆವರಣದಲ್ಲಿ 18 ದೇವಸ್ಥಾನಗಳಿವೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A005_add", "qid": "A005", "text": "ಅರಮನೆಯ ಆವರಣದಲ್ಲಿ 12 ದೇವಸ್ಥಾನಗಳಿವೆ. ಬೇಲೂರು ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನ ಹಾಸನದಿಂದ 38 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A006_sup", "qid": "A006", "text": "ಅರಮನೆಯ ಐದು ಮಹಡಿಗಳ ಗೋಪುರ 145 ಅಡಿ ಎತ್ತರವಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A006_ext", "qid": "A006", "text": "ಕಲ್ಲಿನಲ್ಲಿ ಕಟ್ಟಲಾಗಿರುವ ಅರಮನೆಯಲ್ಲಿ ಮೂರು ಮಹಡಿಗಳಿದ್ದು, ಕೆಂಪು ಅಮೃತಶಿಲೆಯ ಗುಂಬಗಳು ಹಾಗೂ 145 ಅಡಿ ಎತ್ತರದ ಐದು ಮಹಡಿಗಳುಳ್ಳ ಗೋಪುರವನ್ನು ಅರಮನೆ ಹೊಂದಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A006_sub", "qid": "A006", "text": "ಅರಮನೆಯ ಐದು ಮಹಡಿಗಳ ಗೋಪುರ 154 ಅಡಿ ಎತ್ತರವಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A006_add", "qid": "A006", "text": "ಅರಮನೆಯ ಐದು ಮಹಡಿಗಳ ಗೋಪುರ 145 ಅಡಿ ಎತ್ತರವಿದೆ. ಬಾಹುಬಲಿಯ ವಿಗ್ರಹವನ್ನು ಕ್ರಿ.ಶ. 981ರಲ್ಲಿ ಕೆತ್ತಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A007_sup", "qid": "A007", "text": "1638ರಲ್ಲಿ ಸಿಡಿಲು ಹೊಡೆದು ಅರಮನೆ ಭಾಗಶಃ ಹಾಳಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A007_ext", "qid": "A007", "text": "ಈ ಅರಮನೆ 1638 ರಲ್ಲಿ ಸಿಡಿಲು ಹೊಡೆದು ಭಾಗಶಃ ಹಾಳಾಯಿತು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A007_sub", "qid": "A007", "text": "1638ರಲ್ಲಿ ಭೂಕಂಪ ಹೊಡೆದು ಅರಮನೆ ಭಾಗಶಃ ಹಾಳಾಯಿತು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A007_add", "qid": "A007", "text": "1638ರಲ್ಲಿ ಸಿಡಿಲು ಹೊಡೆದು ಅರಮನೆ ಭಾಗಶಃ ಹಾಳಾಯಿತು. ಕದಂಬರ ದಂಡಾಧಿಕಾರಿಯಾಗಿದ್ದ ಜಯಸಿಂಹನು ಬಾದಾಮಿ ಪ್ರದೇಶದಲ್ಲಿ ಹೊಸ ರಾಜ್ಯ ಸ್ಥಾಪಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A008_sup", "qid": "A008", "text": "ಗೋಲ ಗುಮ್ಮಟವು ಬಿಜಾಪುರದ ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಶಾ ಅವರ ಸಮಾಧಿಯಾಗಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A008_ext", "qid": "A008", "text": "ಗೋಲ್ ಗುಮ್ಮಟ ಬಿಜಾಪುರದಲ್ಲಿ ಸ್ಥಿತವಾಗಿರುವ ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಶಾ (1627 - 1657) ಅವರ ಸಮಾಧಿ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A008_sub", "qid": "A008", "text": "ಗೋಲ ಗುಮ್ಮಟವು ಬಿಜಾಪುರದ ಇಬ್ರಾಹಿಂ ಆದಿಲ್ ಶಾ ಅವರ ಸಮಾಧಿಯಾಗಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A008_add", "qid": "A008", "text": "ಗೋಲ ಗುಮ್ಮಟವು ಬಿಜಾಪುರದ ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಶಾ ಅವರ ಸಮಾಧಿಯಾಗಿದೆ. ಹಾಸನ ಮತ್ತು ಅರಸೀಕೆರೆ ಹಳೇಬೀಡಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣಗಳು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A009_sup", "qid": "A009", "text": "ಗೋಲ ಗುಮ್ಮಟವನ್ನು ವಾಸ್ತುಶಿಲ್ಪಿಗಳಾದ ಯಾಕುತ್ ಮತ್ತು ದಬೂಲ್ ನಿರ್ಮಿಸಿದರು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A009_ext", "qid": "A009", "text": "ಇದನ್ನು 1659ರಲ್ಲಿ ಪ್ರಸಿದ್ದ ವಾಸ್ತುಶಿಲ್ಪಿಗಳಾದ ಯಾಕುತ್ ಮತ್ತು ದಬೂಲ್ರವರು ನಿರ್ಮಿಸಿದ್ದಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A009_sub", "qid": "A009", "text": "ಗೋಲ ಗುಮ್ಮಟವನ್ನು ವಾಸ್ತುಶಿಲ್ಪಿಗಳಾದ ಜಕಣಾಚಾರಿ ಮತ್ತು ದಬೂಲ್ ನಿರ್ಮಿಸಿದರು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A009_add", "qid": "A009", "text": "ಗೋಲ ಗುಮ್ಮಟವನ್ನು ವಾಸ್ತುಶಿಲ್ಪಿಗಳಾದ ಯಾಕುತ್ ಮತ್ತು ದಬೂಲ್ ನಿರ್ಮಿಸಿದರು. ಕೊನೆಯ ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ 2018ರ ಫೆಬ್ರುವರಿ 8ರಂದು ನಡೆಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A010_sup", "qid": "A010", "text": "ಗೋಲ ಗುಮ್ಮಟವನ್ನು 1659ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A010_ext", "qid": "A010", "text": "ಇದನ್ನು 1659ರಲ್ಲಿ ಪ್ರಸಿದ್ದ ವಾಸ್ತುಶಿಲ್ಪಿಗಳಾದ ಯಾಕುತ್ ಮತ್ತು ದಬೂಲ್ರವರು ನಿರ್ಮಿಸಿದ್ದಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A010_sub", "qid": "A010", "text": "ಗೋಲ ಗುಮ್ಮಟವನ್ನು 1695ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A010_add", "qid": "A010", "text": "ಗೋಲ ಗುಮ್ಮಟವನ್ನು 1659ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು. ಹಂಪೆ 1336ರಿಂದ 1565ರವರೆಗೆ ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ರಾಜಧಾನಿಯಾಗಿತ್ತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A011_sup", "qid": "A011", "text": "ಪ್ರಧಾನ ಕೊಠಡಿಯಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಶಬ್ದವೂ ಏಳು ಬಾರಿ ಪ್ರತಿಧ್ವನಿಸುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A011_ext", "qid": "A011", "text": "ಇದರ ವಿಶೇಷ ಆಕರ್ಷಣೆಯೆಂದರೆ ಇದರೊಳಗಿನ ಪ್ರಧಾನ ಕೊಠಡಿಯಲ್ಲಿ ಪ್ರತಿ ಶಬ್ದವೂ ಏಳು ಬಾರಿ ಪ್ರತಿಧ್ವನಿತವಾಗುತ್ತದೆ!ಹಾಗೆಯೆ ಇಲ್ಲಿರುವ \"ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆ\"ಯಲ್ಲಿ ಅತಿ ಸಣ್ಣ ಶಬ್ದವೂ 37 ಮಿ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಬರುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A011_sub", "qid": "A011", "text": "ಪ್ರಧಾನ ಕೊಠಡಿಯಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಶಬ್ದವೂ ಹತ್ತು ಬಾರಿ ಪ್ರತಿಧ್ವನಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A011_add", "qid": "A011", "text": "ಪ್ರಧಾನ ಕೊಠಡಿಯಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಶಬ್ದವೂ ಏಳು ಬಾರಿ ಪ್ರತಿಧ್ವನಿಸುತ್ತದೆ. ಓಬವ್ವ ಒನಕೆಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದು ಶತ್ರು ಸೈನಿಕರನ್ನು ಎದುರಿಸಿದಳು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A012_sup", "qid": "A012", "text": "ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆಯಲ್ಲಿ ಸಣ್ಣ ಶಬ್ದವೂ 37 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A012_ext", "qid": "A012", "text": "ಇದರ ವಿಶೇಷ ಆಕರ್ಷಣೆಯೆಂದರೆ ಇದರೊಳಗಿನ ಪ್ರಧಾನ ಕೊಠಡಿಯಲ್ಲಿ ಪ್ರತಿ ಶಬ್ದವೂ ಏಳು ಬಾರಿ ಪ್ರತಿಧ್ವನಿತವಾಗುತ್ತದೆ!ಹಾಗೆಯೆ ಇಲ್ಲಿರುವ \"ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆ\"ಯಲ್ಲಿ ಅತಿ ಸಣ್ಣ ಶಬ್ದವೂ 37 ಮಿ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಬರುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A012_sub", "qid": "A012", "text": "ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆಯಲ್ಲಿ ಸಣ್ಣ ಶಬ್ದವೂ 73 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A012_add", "qid": "A012", "text": "ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆಯಲ್ಲಿ ಸಣ್ಣ ಶಬ್ದವೂ 37 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸುತ್ತದೆ. ಓಬವ್ವ ಒನಕೆಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದು ಶತ್ರು ಸೈನಿಕರನ್ನು ಎದುರಿಸಿದಳು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A013_sup", "qid": "A013", "text": "ಗೋಲಾಕಾರದ ಗುಂಬಜ್ 39 ಮೀಟರ್ ವ್ಯಾಸವನ್ನು ಹೊಂದಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A013_ext", "qid": "A013", "text": "ಇದರ ಉದ್ದ ಮತ್ತು ಅಗಲ 50 ಮೀ, ಹೊರಗಡೆ ಎತ್ತರ 198 ಅಡಿ ಮತ್ತು ಒಳಗಡೆ ಎತ್ತರ 175 ಅಡಿ ಇದ್ದು ಮೇಲಿನ ಗೋಲಾಕಾರದ ಗುಂಬಜ್ 39 ಮೀ (124 ಅಡಿ) ವ್ಯಾಸ ಹೊಂದಿದೆ.ಅದರಂತೆ 8 ಅಂತಸ್ತುಗಳಿವೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A013_sub", "qid": "A013", "text": "ಗೋಲಾಕಾರದ ಗುಂಬಜ್ 44 ಮೀಟರ್ ವ್ಯಾಸವನ್ನು ಹೊಂದಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A013_add", "qid": "A013", "text": "ಗೋಲಾಕಾರದ ಗುಂಬಜ್ 39 ಮೀಟರ್ ವ್ಯಾಸವನ್ನು ಹೊಂದಿದೆ. 2ನೇ ಪುಲಿಕೇಶಿ ಕ್ರಿ.ಶ. 616ರಲ್ಲಿ ಆಂಧ್ರದ ಕೆಲವು ಭಾಗಗಳನ್ನು ಗೆದ್ದುಕೊಂಡನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A014_sup", "qid": "A014", "text": "ಗೋಲ ಗುಂಬಜ್‌ನ ತಳಹದಿ 205 ಅಡಿಗಳ ಚಚ್ಚೌಕವಾಗಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A014_ext", "qid": "A014", "text": "ಗೋಲ್ ಗುಂಬಜ್ ನ ತಳಹದಿಯು 205 ಅಡಿಗಳ ಚಚ್ಚೌಕ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A014_sub", "qid": "A014", "text": "ಗೋಲ ಗುಂಬಜ್‌ನ ತಳಹದಿ 250 ಅಡಿಗಳ ಚಚ್ಚೌಕವಾಗಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A014_add", "qid": "A014", "text": "ಗೋಲ ಗುಂಬಜ್‌ನ ತಳಹದಿ 205 ಅಡಿಗಳ ಚಚ್ಚೌಕವಾಗಿದೆ. ಬೇಲೂರು ಮಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಸುಮಾರು 130 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A015_sup", "qid": "A015", "text": "ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಷಾ 1627ರಲ್ಲಿ ತಂದೆಯ ನಂತರ ಸಿಂಹಾಸನವನ್ನೇರಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A015_ext", "qid": "A015", "text": "1627ರಲ್ಲಿ ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಷಾ ತನ್ನ ತಂದೆ ಎರಡನೇ ಇಬ್ರಾಹಿಂ ಆದಿಲ್ ಷಾ ಅವರ ನಂತರ ಬಿಜಾಪುರದ ಸಿಂಹಾಸನವನ್ನೇರಿದನು.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A015_sub", "qid": "A015", "text": "ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಷಾ 1637ರಲ್ಲಿ ತಂದೆಯ ನಂತರ ಸಿಂಹಾಸನವನ್ನೇರಿದನು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A015_add", "qid": "A015", "text": "ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಷಾ 1627ರಲ್ಲಿ ತಂದೆಯ ನಂತರ ಸಿಂಹಾಸನವನ್ನೇರಿದನು. ಮೂರು ತಲೆಮಾರಿನವರು ಸೇರಿ 103 ವರ್ಷಗಳಲ್ಲಿ ಈ ಮೇರುಕೃತಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದರು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A016_sup", "qid": "A016", "text": "ಇಬ್ರಾಹಿಂ ಅವರ ಪತ್ನಿ ತಾಜ್ ಸುಲ್ತಾನಾ ಆ ಸಮಾಧಿಯ ನಿರ್ಮಾಣವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದರು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A016_ext", "qid": "A016", "text": "ಇಬ್ರಾಹಿಂ ರೌಜಾ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಈ ಸಮಾಧಿಯ ನಿರ್ಮಾಣ ಕಾರ್ಯವು 1627ರಲ್ಲಿ ಇಬ್ರಾಹಿಂ ಅವರ ನಿಧನಕ್ಕೆ ಸ್ವಲ್ಪ ಮುಂಚೆ ಅವರ ಪತ್ನಿ ತಾಜ್ ಸುಲ್ತಾನಾ ಅವರಿಂದ ಪೂರ್ಣಗೊಳಿಸಲಾಯಿತು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A016_sub", "qid": "A016", "text": "ಇಬ್ರಾಹಿಂ ಅವರ ಪತ್ನಿ ಚಾಂದ್ ಬೀಬಿ ಆ ಸಮಾಧಿಯ ನಿರ್ಮಾಣವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದರು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A016_add", "qid": "A016", "text": "ಇಬ್ರಾಹಿಂ ಅವರ ಪತ್ನಿ ತಾಜ್ ಸುಲ್ತಾನಾ ಆ ಸಮಾಧಿಯ ನಿರ್ಮಾಣವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದರು. ಗೊಮ್ಮಟೇಶ್ವರನು ಆದಿತೀರ್ಥಂಕರ ವೃಷಭನಾಥನ ಕಿರಿಯ ಪುತ್ರ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A017_sup", "qid": "A017", "text": "ಕದಂಬರ ದಂಡಾಧಿಕಾರಿಯಾಗಿದ್ದ ಜಯಸಿಂಹನು ಬಾದಾಮಿ ಪ್ರದೇಶದಲ್ಲಿ ಹೊಸ ರಾಜ್ಯ ಸ್ಥಾಪಿಸಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A017_ext", "qid": "A017", "text": "ಕನ್ನಡಿಗರ ಮೊಟ್ಟ ಮೊದಲ ಸಾಮ್ರಾಜ್ಯವಾದ ಕದಂಬರ ಆಳ್ವಿಕೆಯಲ್ಲಿ ದಂಡಾಧಿಕಾಕಾರಿಯಾಗಿದ್ದ ಜಯಸಿಂಹನೆಂಬುವನು ಕ್ರಿ ಶ 500 ರಲ್ಲಿ ಸಿಡಿದುಹೋಗಿ ಹೊಸ ತಂಡವೊಂದನ್ನು ಕಟ್ಟಿ, ಈಗಿನ ಬಾದಾಮಿ ಪ್ರದೇಶದಲ್ಲಿ ಹೊಸ ರಾಜ್ಯ ಸ್ಥಾಪಿಸಿದ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A017_sub", "qid": "A017", "text": "ಕದಂಬರ ದಂಡಾಧಿಕಾರಿಯಾಗಿದ್ದ ಮಯೂರವರ್ಮನು ಬಾದಾಮಿ ಪ್ರದೇಶದಲ್ಲಿ ಹೊಸ ರಾಜ್ಯ ಸ್ಥಾಪಿಸಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A017_add", "qid": "A017", "text": "ಕದಂಬರ ದಂಡಾಧಿಕಾರಿಯಾಗಿದ್ದ ಜಯಸಿಂಹನು ಬಾದಾಮಿ ಪ್ರದೇಶದಲ್ಲಿ ಹೊಸ ರಾಜ್ಯ ಸ್ಥಾಪಿಸಿದನು. ಆ ಘಟನೆಗೆ ಸಂಬಂಧಿಸಿದ ಕೆಚ್ಚೆದೆಯ ಮಹಿಳೆ ಓಬವ್ವ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A018_sup", "qid": "A018", "text": "ಕೀರ್ತಿವರ್ಮನು ಕ್ರಿ.ಶ. 597ರಲ್ಲಿ ಪಲ್ಲವರೊಂದಿಗಿನ ಯುದ್ಧದಲ್ಲಿ ಮಡಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A018_ext", "qid": "A018", "text": "ಕೀರ್ತಿವರ್ಮ ಕ್ರಿ ಶ 597ರಲ್ಲಿ ನಡೆದ ಪಲ್ಲವರೊಂದಿಗಿನ ಯುದ್ಧದಲ್ಲಿ ಮಡಿದಾಗ 2ನೇ ಪುಲಿಕೇಶಿಯೂ ಸೇರಿದಂತೆ ಅವನ ಮಕ್ಕಳೆಲ್ಲ ಚಿಕ್ಕವರಿದ್ದರು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A018_sub", "qid": "A018", "text": "ಕೀರ್ತಿವರ್ಮನು ಕ್ರಿ.ಶ. 597ರಲ್ಲಿ ಚೋಳರೊಂದಿಗಿನ ಯುದ್ಧದಲ್ಲಿ ಮಡಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A018_add", "qid": "A018", "text": "ಕೀರ್ತಿವರ್ಮನು ಕ್ರಿ.ಶ. 597ರಲ್ಲಿ ಪಲ್ಲವರೊಂದಿಗಿನ ಯುದ್ಧದಲ್ಲಿ ಮಡಿದನು. ಬೇಲೂರು ಮಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಸುಮಾರು 130 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A019_sup", "qid": "A019", "text": "ಕೀರ್ತಿವರ್ಮನ ತಮ್ಮನಾದ ಮಂಗಳೇಶನು ಸುಮಾರು 12 ವರ್ಷ ರಾಜ್ಯವಾಳಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A019_ext", "qid": "A019", "text": "ಆದ್ದರಿಂದ ಕೀರ್ತಿವರ್ಮನ ತಮ್ಮನಾದ ಮಂಗಳೇಶನು ಸುಮಾರು 12ವರ್ಷ ರಾಜ್ಯವಾಳಿದ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A019_sub", "qid": "A019", "text": "ಕೀರ್ತಿವರ್ಮನ ತಮ್ಮನಾದ ರಣರಾಗನು ಸುಮಾರು 12 ವರ್ಷ ರಾಜ್ಯವಾಳಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A019_add", "qid": "A019", "text": "ಕೀರ್ತಿವರ್ಮನ ತಮ್ಮನಾದ ಮಂಗಳೇಶನು ಸುಮಾರು 12 ವರ್ಷ ರಾಜ್ಯವಾಳಿದನು. ಹೈದರಾಲಿ ವೀರ ಮದಕರಿ ನಾಯಕನನ್ನು ಸೋಲಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A020_sup", "qid": "A020", "text": "2ನೇ ವಿಕ್ರಮಾದಿತ್ಯನು ಪಲ್ಲವರನ್ನು ಸೋಲಿಸಿ ಕಂಚಿಯಲ್ಲಿ ಕನ್ನಡ ಶಾಸನ ನೆಡೆಸಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A020_ext", "qid": "A020", "text": "2ನೇ ವಿಕ್ರಮಾದಿತ್ಯ ತನ್ನ ಮುತ್ತಾತನಂತೆ ಅತ್ಯಂತ ಶೂರ ದೊರೆಯಾಗಿದ್ದು ತಮ್ಮ ಪಾರಂಪರಿಕ ವೈರಿಗಳಾಗಿದ್ದ ಪಲ್ಲವರನ್ನು ಅವರದ್ದೇ ನೆಲದಲ್ಲಿ ಸೋಲಿಸಿ ಕಂಚಿಯ ಕೈಲಾಸನಾಥರ್ ದೇವಾಲಯದಲ್ಲಿ ಕನ್ನಡ ಶಾಸನೊವೊಂದನ್ನು ನೆಡೆಸುತ್ತಾನೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A020_sub", "qid": "A020", "text": "2ನೇ ಕೀರ್ತಿವರ್ಮನು ಪಲ್ಲವರನ್ನು ಸೋಲಿಸಿ ಕಂಚಿಯಲ್ಲಿ ಕನ್ನಡ ಶಾಸನ ನೆಡೆಸಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A020_add", "qid": "A020", "text": "2ನೇ ವಿಕ್ರಮಾದಿತ್ಯನು ಪಲ್ಲವರನ್ನು ಸೋಲಿಸಿ ಕಂಚಿಯಲ್ಲಿ ಕನ್ನಡ ಶಾಸನ ನೆಡೆಸಿದನು. ಆನೆಗುಂದಿ ಹಂಪಿಯಿಂದ 10 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿ ತುಂಗಭದ್ರಾ ನದಿಯ ಉತ್ತರ ದಡದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A021_sup", "qid": "A021", "text": "ಬಾದಾಮಿ ಚಾಲುಕ್ಯರ ಸಾಮ್ರಾಜ್ಯ ಕ್ರಿ.ಶ. 753ರಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A021_ext", "qid": "A021", "text": "ಇಂಥ ಹೆಮ್ಮೆಯ ಸಾಮ್ರಾಜ್ಯ ಕ್ರಿ ಶ 753ರಲ್ಲಿ ಕೀರ್ತಿವರ್ಮನಿಂದ ಕೊನೆಯಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A021_sub", "qid": "A021", "text": "ಬಾದಾಮಿ ಚಾಲುಕ್ಯರ ಸಾಮ್ರಾಜ್ಯ ಕ್ರಿ.ಶ. 735ರಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A021_add", "qid": "A021", "text": "ಬಾದಾಮಿ ಚಾಲುಕ್ಯರ ಸಾಮ್ರಾಜ್ಯ ಕ್ರಿ.ಶ. 753ರಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು. ಐಹೊಳೆಯಲ್ಲಿ ಸುಮಾರು 120 ದೇವಾಲಯಗಳು ಮತ್ತು 4 ಗುಹಾಲಯಗಳಿವೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A022_sup", "qid": "A022", "text": "ರಾಷ್ಟ್ರಕೂಟರು ಸುಮಾರು 250 ವರ್ಷಗಳ ಕಾಲ ಆಡಳಿತ ನಡೆಸಿದರು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A022_ext", "qid": "A022", "text": "ನಂತರ ರಾಷ್ಟ್ರಕೂಟರು ಸುಮಾರು 250 ವರ್ಷ ಆಡಳಿತ ನಡೆಸುತ್ತಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A022_sub", "qid": "A022", "text": "ರಾಷ್ಟ್ರಕೂಟರು ಸುಮಾರು 150 ವರ್ಷಗಳ ಕಾಲ ಆಡಳಿತ ನಡೆಸಿದರು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A022_add", "qid": "A022", "text": "ರಾಷ್ಟ್ರಕೂಟರು ಸುಮಾರು 250 ವರ್ಷಗಳ ಕಾಲ ಆಡಳಿತ ನಡೆಸಿದರು. ಪುರಾತತ್ವ ಇಲಾಖೆ ಐಹೊಳೆಯ ದೇವಾಲಯಗಳನ್ನು 22 ವಿಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A023_sup", "qid": "A023", "text": "ಚಾಲುಕ್ಯ ದೊರೆ 2ನೇ ತೈಲಪನು ಕರ್ಕನನ್ನು ಸೋಲಿಸಿ ಆಡಳಿತವನ್ನು ಮರಳಿ ಪಡೆದನು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A023_ext", "qid": "A023", "text": "ಕ್ರಿ ಶ 973ರಲ್ಲಿ ಮತ್ತೆ ಚಾಲುಕ್ಯರು 2ನೇ ತೈಲಪನು ರಾಷ್ಟ್ರಕೂಟರ 2ನೇ ಕರ್ಕನನ್ನು ಸೋಲಿಸುವ ಮೂಲಕ ಆಡಳಿತವನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯುತ್ತಾನೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A023_sub", "qid": "A023", "text": "ಚಾಲುಕ್ಯ ದೊರೆ 2ನೇ ಮಂಗಳೇಶನು ಕರ್ಕನನ್ನು ಸೋಲಿಸಿ ಆಡಳಿತವನ್ನು ಮರಳಿ ಪಡೆದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A023_add", "qid": "A023", "text": "ಚಾಲುಕ್ಯ ದೊರೆ 2ನೇ ತೈಲಪನು ಕರ್ಕನನ್ನು ಸೋಲಿಸಿ ಆಡಳಿತವನ್ನು ಮರಳಿ ಪಡೆದನು. ಸಾಸಿವೆಕಾಳು ಗಣಪತಿ ವಿಗ್ರಹವು 8 ಅಡಿ ಉದ್ದವಾಗಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A024_sup", "qid": "A024", "text": "2ನೇ ಪುಲಿಕೇಶಿ ಕ್ರಿ.ಶ. 616ರಲ್ಲಿ ಆಂಧ್ರದ ಕೆಲವು ಭಾಗಗಳನ್ನು ಗೆದ್ದುಕೊಂಡನು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A024_ext", "qid": "A024", "text": "ಕ್ರಿ ಶ 616ರಲ್ಲಿ 2ನೇ ಪುಲಿಕೇಶಿ ತನ್ನ ಶೌರ್ಯ-ಸಾಹಸಗಳಿಂದ ಆಂಧ್ರಪ್ರದೇಶದ ಕೆಲ ಭಾಗಗಳನ್ನು ಗೆದ್ದುಕೊಂಡ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A024_sub", "qid": "A024", "text": "2ನೇ ಪುಲಿಕೇಶಿ ಕ್ರಿ.ಶ. 661ರಲ್ಲಿ ಆಂಧ್ರದ ಕೆಲವು ಭಾಗಗಳನ್ನು ಗೆದ್ದುಕೊಂಡನು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A024_add", "qid": "A024", "text": "2ನೇ ಪುಲಿಕೇಶಿ ಕ್ರಿ.ಶ. 616ರಲ್ಲಿ ಆಂಧ್ರದ ಕೆಲವು ಭಾಗಗಳನ್ನು ಗೆದ್ದುಕೊಂಡನು. ನಾಲ್ಕನೇ ರಾಚಮಲ್ಲನ ಮಂತ್ರಿ ಚಾವುಂಡರಾಯನು ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A025_sup", "qid": "A025", "text": "1ನೇ ವಿಕ್ರಮಾದಿತ್ಯನ ಕಾಲದಿಂದ ಶಿವಮಂಡಲ ದೀಕ್ಷೆ ಪಡೆದು ಅವರು ಶೈವರಾದರು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A025_ext", "qid": "A025", "text": "ಮೂಲತ: ವೈಷ್ಣವ ಮತಾವಲಂಬಿಗಳಾಗಿದ್ದ ಇವರು 1ನೇ ವಿಕ್ರಮಾದಿತ್ಯನ ಕಾಲದಿಂದ 'ಶಿವಮಂಡಲ ದೀಕ್ಷೆ' ಪಡೆದು ಶೈವ ಸಂಪ್ರದಾಯವನ್ನು ಅನುಸರಿಸಲು ಶುರುಮಾಡಿದರು.ಕದಂಬರ ಆಡಳಿತದಲ್ಲಿ ದಂಡಾಧೀಶನಾಗಿ ಈ ಪ್ರಾಂತದಲ್ಲಿ ನಿಯುಕ್ತನಾಗಿದ್ದ ಜಯಸಿಂಹನೆಂಬುವವ ಮೊತ್ತಮೊದಲು ಸ್ವತಂತ್ರವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಶುರು ಮಾಡುತ್ತಾನೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A025_sub", "qid": "A025", "text": "1ನೇ ಕೀರ್ತಿವರ್ಮನ ಕಾಲದಿಂದ ಶಿವಮಂಡಲ ದೀಕ್ಷೆ ಪಡೆದು ಅವರು ಶೈವರಾದರು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A025_add", "qid": "A025", "text": "1ನೇ ವಿಕ್ರಮಾದಿತ್ಯನ ಕಾಲದಿಂದ ಶಿವಮಂಡಲ ದೀಕ್ಷೆ ಪಡೆದು ಅವರು ಶೈವರಾದರು. ಲಾಡಖಾನ್ ದೇವಾಲಯವು ಕ್ರಿ.ಶ. 450ರಲ್ಲಿ ನಿರ್ಮಿತವಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A026_sup", "qid": "A026", "text": "ಐಹೊಳೆಯು ಮಲಪ್ರಭಾ ನದಿಯ ದಂಡೆಯ ಮೇಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A026_ext", "qid": "A026", "text": "ಮೀ ಹಾಗೂ ಹುನಗುಂದ ದಿಂದ 35 ಕಿ.ಮಿ ಗಳ ದೂರದಲ್ಲಿ ಮಲಪ್ರಭಾ ನದಿಯ ದಂಡೆಯಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A026_sub", "qid": "A026", "text": "ಐಹೊಳೆಯು ತುಂಗಭದ್ರಾ ನದಿಯ ದಂಡೆಯ ಮೇಲಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A026_add", "qid": "A026", "text": "ಐಹೊಳೆಯು ಮಲಪ್ರಭಾ ನದಿಯ ದಂಡೆಯ ಮೇಲಿದೆ. ಅರಮನೆಯ ನಿರ್ಮಾಣ ಕಾರ್ಯ 1897ರಲ್ಲಿ ಪ್ರಾರಂಭವಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A027_sup", "qid": "A027", "text": "ಐಹೊಳೆ ಬೆಂಗಳೂರಿನಿಂದ 483 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A027_ext", "qid": "A027", "text": "ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ತೊಟ್ಟಿಲು ಎನಿಸಿರುವ ಐಹೊಳೆಯು, ಬೆಂಗಳೂರಿನಿಂದ 483 ಕಿ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A027_sub", "qid": "A027", "text": "ಐಹೊಳೆ ಬೆಂಗಳೂರಿನಿಂದ 348 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A027_add", "qid": "A027", "text": "ಐಹೊಳೆ ಬೆಂಗಳೂರಿನಿಂದ 483 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ಗೋಲ ಗುಮ್ಮಟವು ಬಿಜಾಪುರದ ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಶಾ ಅವರ ಸಮಾಧಿಯಾಗಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A028_sup", "qid": "A028", "text": "ಐಹೊಳೆಯಲ್ಲಿ ಸುಮಾರು 120 ದೇವಾಲಯಗಳು ಮತ್ತು 4 ಗುಹಾಲಯಗಳಿವೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A028_ext", "qid": "A028", "text": "ವಾಸ್ತುಶಿಲ್ಪ: ಇಲ್ಲಿ ಸುಮಾರು 120 ದೇವಾಲಯ ಹಾಗು 4 ಗುಹಾಲಯಗಳನ್ನು ಕಾಣಬಹುದು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A028_sub", "qid": "A028", "text": "ಐಹೊಳೆಯಲ್ಲಿ ಸುಮಾರು 210 ದೇವಾಲಯಗಳು ಮತ್ತು 4 ಗುಹಾಲಯಗಳಿವೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A028_add", "qid": "A028", "text": "ಐಹೊಳೆಯಲ್ಲಿ ಸುಮಾರು 120 ದೇವಾಲಯಗಳು ಮತ್ತು 4 ಗುಹಾಲಯಗಳಿವೆ. ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಷಾ 1627ರಲ್ಲಿ ತಂದೆಯ ನಂತರ ಸಿಂಹಾಸನವನ್ನೇರಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A029_sup", "qid": "A029", "text": "ಪುರಾತತ್ವ ಇಲಾಖೆ ಐಹೊಳೆಯ ದೇವಾಲಯಗಳನ್ನು 22 ವಿಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A029_ext", "qid": "A029", "text": "ಐಹೊಳೆಯ ದೇವಾಲಯಗಳನ್ನು ಪುರಾತತ್ವ ಸರ್ವೇಕ್ಷಣ ಇಲಾಖೆ 22 ವಿಭಾಗಳಾಗಿ ವಿಂಗಡಿಸಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A029_sub", "qid": "A029", "text": "ಪುರಾತತ್ವ ಇಲಾಖೆ ಐಹೊಳೆಯ ದೇವಾಲಯಗಳನ್ನು 12 ವಿಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A029_add", "qid": "A029", "text": "ಪುರಾತತ್ವ ಇಲಾಖೆ ಐಹೊಳೆಯ ದೇವಾಲಯಗಳನ್ನು 22 ವಿಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸಿದೆ. ಶಸ್ತ್ರಾಗಾರ ಸ್ಥಳಾಂತರಕ್ಕೆ ಒಟ್ಟು 13.6 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A030_sup", "qid": "A030", "text": "ಲಾಡಖಾನ್ ದೇವಾಲಯವು ಕ್ರಿ.ಶ. 450ರಲ್ಲಿ ನಿರ್ಮಿತವಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A030_ext", "qid": "A030", "text": "ಕ್ರಿ.ಶ.450ರಲ್ಲಿ ನಿರ್ಮಿತವಾದ ಲಾಡಖಾನ್ದ್ದೇ ಇಲ್ಲಿನ ಪ್ರಾಚೀನ ದೇವಾಲಯ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A030_sub", "qid": "A030", "text": "ಲಾಡಖಾನ್ ದೇವಾಲಯವು ಕ್ರಿ.ಶ. 540ರಲ್ಲಿ ನಿರ್ಮಿತವಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A030_add", "qid": "A030", "text": "ಲಾಡಖಾನ್ ದೇವಾಲಯವು ಕ್ರಿ.ಶ. 450ರಲ್ಲಿ ನಿರ್ಮಿತವಾಯಿತು. ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಚಿತ್ರದುರ್ಗದ ನಾಯಕರು ಕಟ್ಟಿದರು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A031_sup", "qid": "A031", "text": "2ನೇ ಪುಲಿಕೇಶಿಯ ಆಶ್ರಯದಲ್ಲಿದ್ದ ರವಿಕೀರ್ತಿ ಮೇಗುಟಿ ದೇವಾಲಯವನ್ನು ನಿರ್ಮಿಸಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A031_ext", "qid": "A031", "text": "ಕ್ರಿ.ಶ.634ರಲ್ಲಿ 2ನೆಯ ಪುಲಿಕೇಶಿಯ ಕಾಲದಲ್ಲಿ ಅವನ ಆಶ್ರಯದಲ್ಲಿದ್ದ ರವಿಕೀರ್ತಿಯಿಂದ ಮೇಗುಟಿ(ಮೇಗುಡಿ ಅಂದರೆ ಮೇಲಿನ ಗುಡಿ) ದೇವಾಲಯವು ನಿರ್ಮಾಣವಾಯಿತು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A031_sub", "qid": "A031", "text": "2ನೇ ಪುಲಿಕೇಶಿಯ ಆಶ್ರಯದಲ್ಲಿದ್ದ ಪಂಪ ಮೇಗುಟಿ ದೇವಾಲಯವನ್ನು ನಿರ್ಮಿಸಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A031_add", "qid": "A031", "text": "2ನೇ ಪುಲಿಕೇಶಿಯ ಆಶ್ರಯದಲ್ಲಿದ್ದ ರವಿಕೀರ್ತಿ ಮೇಗುಟಿ ದೇವಾಲಯವನ್ನು ನಿರ್ಮಿಸಿದನು. ಬ್ರಿಟಿಷ್ ಇಂಜಿನಿಯರ್ ಹೆನ್ರಿ ಇರ್ವಿನ್ ಅವರನ್ನು ಅರಮನೆ ಕಟ್ಟಲು ನೇಮಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A032_sup", "qid": "A032", "text": "ಐಹೊಳೆಯನ್ನು ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ತೊಟ್ಟಿಲು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A032_ext", "qid": "A032", "text": "ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ತೊಟ್ಟಿಲು ಎನಿಸಿರುವ ಐಹೊಳೆಯು, ಬೆಂಗಳೂರಿನಿಂದ 483 ಕಿ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A032_sub", "qid": "A032", "text": "ಐಹೊಳೆಯನ್ನು ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ರಾಜಧಾನಿ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A032_add", "qid": "A032", "text": "ಐಹೊಳೆಯನ್ನು ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ತೊಟ್ಟಿಲು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಗೋಲ ಗುಮ್ಮಟವನ್ನು 1659ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A033_sup", "qid": "A033", "text": "ಕೊಂಟ ಅಥವಾ ತ್ರಿಶೂಲವನ್ನು ಸದಾ ಹೊಂದಿದ್ದ ವ್ಯಕ್ತಿಯೊಬ್ಬನು ಅಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದ ಕಾರಣ ಆ ಹೆಸರು ಬಂತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A033_ext", "qid": "A033", "text": "ಕೊಂಟಿಗುಡಿ (ಕೊಂಟ ಅಥವಾ ತ್ರಿಶೂಲವನ್ನು ಸದಾ ಹೊಂದಿದವನೊಬ್ಬನು ವಾಸಿಸುತ್ತಿದ್ದ ಕಾರಣ ಈ ಹೆಸರು) ಎಂದು ಹೆಸರು ಪಡೆದ ದೇವಾಲಯದ 4 ಕಂಭಗಳಿಗೆ ಆಧಾರವೇ ಇಲ್ಲ ;ಅವು ಅಡಿಯಿಂದ ಗುಂಡಾದ ಬೋದಿಗೆಯವರೆಗೆ ಚೌಕಾಕಾರವಾಗಿವೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A033_sub", "qid": "A033", "text": "ಕೊಂಟ ಅಥವಾ ಖಡ್ಗವನ್ನು ಸದಾ ಹೊಂದಿದ್ದ ವ್ಯಕ್ತಿಯೊಬ್ಬನು ಅಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದ ಕಾರಣ ಆ ಹೆಸರು ಬಂತು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A033_add", "qid": "A033", "text": "ಕೊಂಟ ಅಥವಾ ತ್ರಿಶೂಲವನ್ನು ಸದಾ ಹೊಂದಿದ್ದ ವ್ಯಕ್ತಿಯೊಬ್ಬನು ಅಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದ ಕಾರಣ ಆ ಹೆಸರು ಬಂತು. ನಾಲ್ಕನೇ ರಾಚಮಲ್ಲನ ಮಂತ್ರಿ ಚಾವುಂಡರಾಯನು ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A034_sup", "qid": "A034", "text": "ದುರ್ಗೆಯ ಮಂದಿರವನ್ನು ಕ್ರಿ.ಶ. 5ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಿಸಲಾಗಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A034_ext", "qid": "A034", "text": "ಐಹೊಳೆಯ ಕೋಟೆಯನ್ನು ಉತ್ತರ ರಸ್ತೆಯಿಂದ ಪ್ರವೇಶಿಸುತ್ತಿದ್ದಂತೆಯೇ ಕಾಣುವ ಕ್ರಿ.ಶ 5ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಿಸಲಾಗಿರುವ ಸುಂದರ ಹಾಗೂ ಮನಮೋಹಕ ಕೆತ್ತನೆಗಳಿಂದ ಕಂಗೊಳಿಸುವ ದುರ್ಗೆಯ ಮಂದಿರ ಮನಸೆಳೆಯುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A034_sub", "qid": "A034", "text": "ದುರ್ಗೆಯ ಮಂದಿರವನ್ನು ಕ್ರಿ.ಶ. 8ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಿಸಲಾಗಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A034_add", "qid": "A034", "text": "ದುರ್ಗೆಯ ಮಂದಿರವನ್ನು ಕ್ರಿ.ಶ. 5ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಿಸಲಾಗಿದೆ. ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಹೊಯ್ಸಳ ದೊರೆ ವಿಷ್ಣುವರ್ಧನನು ನಿರ್ಮಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A035_sup", "qid": "A035", "text": "ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಹೊಯ್ಸಳ ದೊರೆ ವಿಷ್ಣುವರ್ಧನನು ನಿರ್ಮಿಸಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A035_ext", "qid": "A035", "text": "ಬೇಲೂರಿನಲ್ಲಿರುವ ದೇವಾಲಯವನ್ನು ವಿಷ್ಣುವರ್ಧನನು ಕ್ರಿ.ಶ.1117 ರಲ್ಲಿ ನಿರ್ಮಿಸಿದನು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A035_sub", "qid": "A035", "text": "ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಹೊಯ್ಸಳ ದೊರೆ ವೀರಬಲ್ಲಾಳನು ನಿರ್ಮಿಸಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A035_add", "qid": "A035", "text": "ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಹೊಯ್ಸಳ ದೊರೆ ವಿಷ್ಣುವರ್ಧನನು ನಿರ್ಮಿಸಿದನು. ಚಿತ್ರದುರ್ಗದ ಕೋಟೆ ಹದಿನೆಂಟನೇ ಶತಮಾನಕ್ಕೆ ಸೇರಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A036_sup", "qid": "A036", "text": "ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಕ್ರಿ.ಶ. 1117ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A036_ext", "qid": "A036", "text": "ಬೇಲೂರಿನಲ್ಲಿರುವ ದೇವಾಲಯವನ್ನು ವಿಷ್ಣುವರ್ಧನನು ಕ್ರಿ.ಶ.1117 ರಲ್ಲಿ ನಿರ್ಮಿಸಿದನು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A036_sub", "qid": "A036", "text": "ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಕ್ರಿ.ಶ. 1171ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A036_add", "qid": "A036", "text": "ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಕ್ರಿ.ಶ. 1117ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು. ಓಬವ್ವ ಒನಕೆಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದು ಶತ್ರು ಸೈನಿಕರನ್ನು ಎದುರಿಸಿದಳು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A037_sup", "qid": "A037", "text": "ಮೂರು ತಲೆಮಾರಿನವರು ಸೇರಿ 103 ವರ್ಷಗಳಲ್ಲಿ ಈ ಮೇರುಕೃತಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದರು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A037_ext", "qid": "A037", "text": "ಈ ವಾಸ್ತುಶಿಲ್ಪದ ಮೇರುಕೃತಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ರಾಜಮನೆತನದ ಮೂರು ತಲೆಮಾರಿನವರು 103 ವರ್ಷಗಳನ್ನು ತೆಗೆದುಕೊಂಡರು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A037_sub", "qid": "A037", "text": "ಮೂರು ತಲೆಮಾರಿನವರು ಸೇರಿ 130 ವರ್ಷಗಳಲ್ಲಿ ಈ ಮೇರುಕೃತಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದರು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A037_add", "qid": "A037", "text": "ಮೂರು ತಲೆಮಾರಿನವರು ಸೇರಿ 103 ವರ್ಷಗಳಲ್ಲಿ ಈ ಮೇರುಕೃತಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದರು. ಕಾವೇರಿ ನದಿ ಪೂರ್ವವಾಹಿನಿ ಮತ್ತು ಪಶ್ಚಿಮವಾಹಿನಿಗಳಾಗಿ ಕವಲೊಡೆದು ಹರಿಯುವುದರಿಂದ ಅದು ದ್ವೀಪದಂತಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A038_sup", "qid": "A038", "text": "ಈ ದೇವಾಲಯದ ರಚನೆಯಲ್ಲಿ 1000ಕ್ಕೂ ಹೆಚ್ಚು ಕಲಾವಿದರು ತೊಡಗಿಸಿಕೊಂಡಿದ್ದರು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A038_ext", "qid": "A038", "text": "ಕಲ್ಲಿನ ಮೇಲೆ ಈ ಅದ್ಭುತವನ್ನು ರಚಿಸಲು 1000 ಕ್ಕೂ ಹೆಚ್ಚು ಕಲಾವಿದರು ತೊಡಗಿಸಿಕೊಂಡಿದ್ದಾರೆ ಎಂದು ಹೇಳಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A038_sub", "qid": "A038", "text": "ಈ ದೇವಾಲಯದ ರಚನೆಯಲ್ಲಿ 500ಕ್ಕೂ ಹೆಚ್ಚು ಕಲಾವಿದರು ತೊಡಗಿಸಿಕೊಂಡಿದ್ದರು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A038_add", "qid": "A038", "text": "ಈ ದೇವಾಲಯದ ರಚನೆಯಲ್ಲಿ 1000ಕ್ಕೂ ಹೆಚ್ಚು ಕಲಾವಿದರು ತೊಡಗಿಸಿಕೊಂಡಿದ್ದರು. ವಸ್ತುಸಂಗ್ರಹಾಲಯದ ಪ್ರತಿ ಭೇಟಿಗೆ 20 ರೂಪಾಯಿ ಶುಲ್ಕ ವಿಧಿಸಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A039_sup", "qid": "A039", "text": "ದೇವಾಲಯದಲ್ಲಿ ಒಟ್ಟು 48 ಕಂಬಗಳಿದ್ದು ಎಲ್ಲವೂ ವಿಶಿಷ್ಟ ಕೆತ್ತನೆ ಹೊಂದಿವೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A039_ext", "qid": "A039", "text": "ಇಲ್ಲಿ ಒಟ್ಟು 48 ಕಂಬಗಳಿದ್ದು ಎಲ್ಲವನ್ನೂ ವಿಶಿಷ್ಟವಾಗಿ ಕೆತ್ತಲಾಗಿದೆ ಮತ್ತು ಅಲಂಕರಿಸಲಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A039_sub", "qid": "A039", "text": "ದೇವಾಲಯದಲ್ಲಿ ಒಟ್ಟು 84 ಕಂಬಗಳಿದ್ದು ಎಲ್ಲವೂ ವಿಶಿಷ್ಟ ಕೆತ್ತನೆ ಹೊಂದಿವೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A039_add", "qid": "A039", "text": "ದೇವಾಲಯದಲ್ಲಿ ಒಟ್ಟು 48 ಕಂಬಗಳಿದ್ದು ಎಲ್ಲವೂ ವಿಶಿಷ್ಟ ಕೆತ್ತನೆ ಹೊಂದಿವೆ. ಶಸ್ತ್ರಾಗಾರ ಸ್ಥಳಾಂತರಕ್ಕೆ ಒಟ್ಟು 13.6 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A040_sup", "qid": "A040", "text": "ಬೇಲೂರು ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನ ಹಾಸನದಿಂದ 38 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A040_ext", "qid": "A040", "text": "ಬೇಲೂರು ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನವು ಹಾಸನದಿಂದ 38 ಕಿಮೀ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A040_sub", "qid": "A040", "text": "ಬೇಲೂರು ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನ ಹಾಸನದಿಂದ 83 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A040_add", "qid": "A040", "text": "ಬೇಲೂರು ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನ ಹಾಸನದಿಂದ 38 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆಯಲ್ಲಿ ಸಣ್ಣ ಶಬ್ದವೂ 37 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A041_sup", "qid": "A041", "text": "ಬೇಲೂರಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣ 22 ಕಿಲೋಮೀಟರ್ ದೂರದ ಚಿಕ್ಕಮಗಳೂರು ನಗರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A041_ext", "qid": "A041", "text": "22 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿರುವ ಚಿಕ್ಕಮಗಳೂರು ಬೇಲೂರಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣವನ್ನು ಹೊಂದಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A041_sub", "qid": "A041", "text": "ಬೇಲೂರಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣ 22 ಕಿಲೋಮೀಟರ್ ದೂರದ ಅರಸೀಕೆರೆ ನಗರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A041_add", "qid": "A041", "text": "ಬೇಲೂರಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣ 22 ಕಿಲೋಮೀಟರ್ ದೂರದ ಚಿಕ್ಕಮಗಳೂರು ನಗರದಲ್ಲಿದೆ. ಗೋಲ ಗುಂಬಜ್‌ನ ತಳಹದಿ 205 ಅಡಿಗಳ ಚಚ್ಚೌಕವಾಗಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A042_sup", "qid": "A042", "text": "ಬೇಲೂರು ಮಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಸುಮಾರು 130 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A042_ext", "qid": "A042", "text": "ಬೇಲೂರು ಮಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಸರಿಸುಮಾರು 130 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ ಮತ್ತು ಬೆಂಗಳೂರು ಅಂತರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣವು ಸರಿಸುಮಾರು 222 ಕಿಲೋಮೀಟರ್ ದೂರಬೇಲೂರು ಚೆನ್ನಕೇಶವ ದೇವಸ್ಥಾನವು 10-14ನೇ ಶತಮಾನದ ಕರ್ನಾಟಕದ ಆಡಳಿತಗಾರರಾದ ಹೊಯ್ಸಳರ ರಾಜಧಾನಿಯಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A042_sub", "qid": "A042", "text": "ಬೇಲೂರು ಮಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಸುಮಾರು 310 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A042_add", "qid": "A042", "text": "ಬೇಲೂರು ಮಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಸುಮಾರು 130 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ಕಾವೇರಿ ನದಿ ಪೂರ್ವವಾಹಿನಿ ಮತ್ತು ಪಶ್ಚಿಮವಾಹಿನಿಗಳಾಗಿ ಕವಲೊಡೆದು ಹರಿಯುವುದರಿಂದ ಅದು ದ್ವೀಪದಂತಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A043_sup", "qid": "A043", "text": "ಶ್ರವಣಬೆಳಗೊಳದ ಏಕಶಿಲಾ ಬಾಹುಬಲಿ ಪ್ರತಿಮೆ 58 ಅಡಿ ಎತ್ತರವಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A043_ext", "qid": "A043", "text": "ಚಾವುoಡರಾಯನು ಶ್ರವಣ ಬೆಳಗೊಳದಲ್ಲಿ ಕೆತ್ತಿಸಿದ 58 ಅಡಿ ಎತ್ತರದ ಏಕಶಿಲ ಬಾಹುಬಲಿಯ ಪ್ರತಿಮೆ ಇದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A043_sub", "qid": "A043", "text": "ಶ್ರವಣಬೆಳಗೊಳದ ಏಕಶಿಲಾ ಬಾಹುಬಲಿ ಪ್ರತಿಮೆ 85 ಅಡಿ ಎತ್ತರವಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A043_add", "qid": "A043", "text": "ಶ್ರವಣಬೆಳಗೊಳದ ಏಕಶಿಲಾ ಬಾಹುಬಲಿ ಪ್ರತಿಮೆ 58 ಅಡಿ ಎತ್ತರವಿದೆ. ಶಸ್ತ್ರಾಗಾರವನ್ನು ಮೂಲ ಸ್ಥಳದಿಂದ 130 ಮೀಟರ್ ದೂರಕ್ಕೆ ಸ್ಥಳಾಂತರಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A044_sup", "qid": "A044", "text": "ನಾಲ್ಕನೇ ರಾಚಮಲ್ಲನ ಮಂತ್ರಿ ಚಾವುಂಡರಾಯನು ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿಸಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A044_ext", "qid": "A044", "text": "ಶ್ರವಣ ಬೆಳಗೊಳದ ವಿಂಧ್ಯಗಿರಿಯ ಮೇಲೆ ಕಡೆಯಲಾಗಿರುವ ಈ ಮೂರ್ತಿಯನ್ನು ಚಾವುಂಡರಾಯನು ಬೃಹದಾಕಾರದ ವಿಗ್ರಹವನ್ನು ಕ್ರಿ.ಶ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A044_sub", "qid": "A044", "text": "ನಾಲ್ಕನೇ ರಾಚಮಲ್ಲನ ಮಂತ್ರಿ ವಿಷ್ಣುವರ್ಧನನು ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿಸಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A044_add", "qid": "A044", "text": "ನಾಲ್ಕನೇ ರಾಚಮಲ್ಲನ ಮಂತ್ರಿ ಚಾವುಂಡರಾಯನು ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿಸಿದನು. ಹೈದರಾಲಿ ವೀರ ಮದಕರಿ ನಾಯಕನನ್ನು ಸೋಲಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A045_sup", "qid": "A045", "text": "ಬಾಹುಬಲಿಯ ವಿಗ್ರಹವನ್ನು ಕ್ರಿ.ಶ. 981ರಲ್ಲಿ ಕೆತ್ತಿಸಲಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A045_ext", "qid": "A045", "text": "981 ರಲ್ಲಿ ಕೆತ್ತಿಸಿದನು.ಅರಿಷ್ಟನೇಮಿ ಎಂಬುವ ಶಿಲ್ಪಿ ಕೆತ್ತಿದನೆಂದು ಹೇಳಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A045_sub", "qid": "A045", "text": "ಬಾಹುಬಲಿಯ ವಿಗ್ರಹವನ್ನು ಕ್ರಿ.ಶ. 918ರಲ್ಲಿ ಕೆತ್ತಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A045_add", "qid": "A045", "text": "ಬಾಹುಬಲಿಯ ವಿಗ್ರಹವನ್ನು ಕ್ರಿ.ಶ. 981ರಲ್ಲಿ ಕೆತ್ತಿಸಲಾಯಿತು. ಚಾಲುಕ್ಯ ದೊರೆ 2ನೇ ತೈಲಪನು ಕರ್ಕನನ್ನು ಸೋಲಿಸಿ ಆಡಳಿತವನ್ನು ಮರಳಿ ಪಡೆದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A046_sup", "qid": "A046", "text": "ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ ಪ್ರತಿ 12 ವರ್ಷಗಳಿಗೊಮ್ಮೆ ನಡೆಯುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A046_ext", "qid": "A046", "text": "ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ: ಪ್ರತಿ 12 ವರ್ಷಕ್ಕೊಮ್ಮೆ ನಡೆಯುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A046_sub", "qid": "A046", "text": "ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ ಪ್ರತಿ 10 ವರ್ಷಗಳಿಗೊಮ್ಮೆ ನಡೆಯುತ್ತದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A046_add", "qid": "A046", "text": "ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ ಪ್ರತಿ 12 ವರ್ಷಗಳಿಗೊಮ್ಮೆ ನಡೆಯುತ್ತದೆ. ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆಯಲ್ಲಿ ಸಣ್ಣ ಶಬ್ದವೂ 37 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A047_sup", "qid": "A047", "text": "ಕೊನೆಯ ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ 2018ರ ಫೆಬ್ರುವರಿ 8ರಂದು ನಡೆಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A047_ext", "qid": "A047", "text": "ಇಲ್ಲಿ 12 ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಮಹಮಸ್ತಾಭಿಶೇಕವನ್ನು ನೆರವೆರಿಸಲಾಗುತ್ತದೆ.ಕೊನೆಯಬಾರಿ 2018 ಫೆಬ್ರುವರಿ 8 ರಂದು ನಡೆದಿತ್ತು,ಮುಂದೆ 2030 ರಲ್ಲಿ ನಡೆಯಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A047_sub", "qid": "A047", "text": "ಕೊನೆಯ ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ 2006ರ ಫೆಬ್ರುವರಿ 8ರಂದು ನಡೆಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A047_add", "qid": "A047", "text": "ಕೊನೆಯ ಮಹಾಮಸ್ತಕಾಭಿಷೇಕ 2018ರ ಫೆಬ್ರುವರಿ 8ರಂದು ನಡೆಯಿತು. 13 ಕಿಲೋಮೀಟರ್ ದೂರದ ಹೊಸಪೇಟೆ ಹಂಪೆಗೆ ಅತಿ ಹತ್ತಿರದ ತಾಲ್ಲೂಕು ಕೇಂದ್ರ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A048_sup", "qid": "A048", "text": "ವಿಂಧ್ಯಗಿರಿ ಬೆಟ್ಟ ಏರಲು ಸುಮಾರು 700 ಮೆಟ್ಟಿಲುಗಳನ್ನು ಹತ್ತಬೇಕು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A048_ext", "qid": "A048", "text": "ಮತ್ತೊಂದೆಡೆ ಪ್ರಸಿದ್ದ ಶಿಲ್ಪಿ \"ವೀರ ಶಂಭು ಕಲ್ಕುಡ \"ಕೆತ್ತಿದನೆಂದು ಹೇಳಲ್ಪಡುತ್ತದೆ.(ಕೋಟಿ ಚೆನ್ನಯ:-ಡಾ| ವಾಮನ ನಂದಾವರ ಪುಟ219) ವಿಂಧ್ಯಗಿರಿಯ ಬೆಟ್ಟದ ಮೇಲಕ್ಕೆ ಹೋಗಲು ಸುಮಾರು 700 ಮೆಟ್ಟಿಲುಗಳನ್ನು ಹತ್ತಬೇಕಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A048_sub", "qid": "A048", "text": "ವಿಂಧ್ಯಗಿರಿ ಬೆಟ್ಟ ಏರಲು ಸುಮಾರು 1000 ಮೆಟ್ಟಿಲುಗಳನ್ನು ಹತ್ತಬೇಕು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A048_add", "qid": "A048", "text": "ವಿಂಧ್ಯಗಿರಿ ಬೆಟ್ಟ ಏರಲು ಸುಮಾರು 700 ಮೆಟ್ಟಿಲುಗಳನ್ನು ಹತ್ತಬೇಕು. ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯದ ಗೋಪುರ 50 ಮೀಟರ್ ಎತ್ತರವಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A049_sup", "qid": "A049", "text": "ಗೊಮ್ಮಟೇಶ್ವರನು ಆದಿತೀರ್ಥಂಕರ ವೃಷಭನಾಥನ ಕಿರಿಯ ಪುತ್ರ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A049_ext", "qid": "A049", "text": "ಗೊಮ್ಮಟೇಶ್ವರ ಆದಿತೀರ್ಥಾಂಕನಾದ ವೃಷಭನಾಥನ ಕಿರಿಯ ಪುತ್ರ.ವೃಷಭನಾಥನಿಗೆ ಸುನಂದಾ ಮತ್ತು ನಂದಾ ಎಂಬ ಇಬ್ಬರು ಪತ್ನಿಯರು.ವೃಷಭನಾಥನಿಗೆ 101 ಮಕ್ಕಳು ಅದರಲ್ಲಿ ಸುನಂದೇಯ ಮಗನೆ ಗೊಮ್ಮಟೇಶ್ವರ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A049_sub", "qid": "A049", "text": "ಗೊಮ್ಮಟೇಶ್ವರನು ಆದಿತೀರ್ಥಂಕರ ಮಹಾವೀರನ ಕಿರಿಯ ಪುತ್ರ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A049_add", "qid": "A049", "text": "ಗೊಮ್ಮಟೇಶ್ವರನು ಆದಿತೀರ್ಥಂಕರ ವೃಷಭನಾಥನ ಕಿರಿಯ ಪುತ್ರ. 2ನೇ ಪುಲಿಕೇಶಿ ಕ್ರಿ.ಶ. 616ರಲ್ಲಿ ಆಂಧ್ರದ ಕೆಲವು ಭಾಗಗಳನ್ನು ಗೆದ್ದುಕೊಂಡನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A050_sup", "qid": "A050", "text": "ಶ್ರವಣಬೆಳಗೊಳ ಬೆಂಗಳೂರಿನಿಂದ 148 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A050_ext", "qid": "A050", "text": "ಹಾಸನ ಜಿಲ್ಲೆಯ ಚನ್ನರಾಯಪಟ್ಟಣ ತಾಲ್ಲೂಕಿನ ಹೋಬಳಿ ಕೇಂದ್ರವು ಬೆಂಗಳೂರಿನಿಂದ 148 ಕಿ.ಮೀಗಳ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A050_sub", "qid": "A050", "text": "ಶ್ರವಣಬೆಳಗೊಳ ಬೆಂಗಳೂರಿನಿಂದ 184 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A050_add", "qid": "A050", "text": "ಶ್ರವಣಬೆಳಗೊಳ ಬೆಂಗಳೂರಿನಿಂದ 148 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ದುರ್ಗೆಯ ಮಂದಿರವನ್ನು ಕ್ರಿ.ಶ. 5ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಿಸಲಾಗಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A051_sup", "qid": "A051", "text": "ಅರಿಷ್ಟನೇಮಿ ಎಂಬ ಶಿಲ್ಪಿ ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿದನೆಂದು ಹೇಳಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A051_ext", "qid": "A051", "text": "981 ರಲ್ಲಿ ಕೆತ್ತಿಸಿದನು.ಅರಿಷ್ಟನೇಮಿ ಎಂಬುವ ಶಿಲ್ಪಿ ಕೆತ್ತಿದನೆಂದು ಹೇಳಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A051_sub", "qid": "A051", "text": "ಜಕಣಾಚಾರಿ ಎಂಬ ಶಿಲ್ಪಿ ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿದನೆಂದು ಹೇಳಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A051_add", "qid": "A051", "text": "ಅರಿಷ್ಟನೇಮಿ ಎಂಬ ಶಿಲ್ಪಿ ಈ ಮೂರ್ತಿಯನ್ನು ಕೆತ್ತಿದನೆಂದು ಹೇಳಲಾಗುತ್ತದೆ. ಹಾಸನ ಮತ್ತು ಅರಸೀಕೆರೆ ಹಳೇಬೀಡಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣಗಳು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A052_sup", "qid": "A052", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಚಿತ್ರದುರ್ಗದ ನಾಯಕರು ಕಟ್ಟಿದರು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A052_ext", "qid": "A052", "text": "ಚಂದ್ರವಳ್ಳಿ ತೋಟ, ಹಿರಿಯೂರು, ಜೋಗಿಮಟ್ಟಿ,ಕಲ್ಲಿನಕೋಟೆ,ಗಾಯತ್ರಿ ಜಲಾಶಯ, ಇತ್ಯಾದಿ..ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯು ಹದಿನೆಂಟನೇ ಶತಮಾನಕ್ಕೆ ಸೇರಿದೆ.ಈ ಕೋಟೆಯನ್ನು ಕಟ್ಟಿದವರು ಚಿತ್ರದುರ್ಗದ ನಾಯಕರು.ಗ್ರಾನೇಟ್ ಅಥವ ಖನಿಜ ಕಲ್ಲಿನ ಸಹಾಯದಿಂದ ಈ ಕೋಟೆಯನ್ನು ಕಟ್ಟಿದ್ದಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A052_sub", "qid": "A052", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಚಿತ್ರದುರ್ಗದ ಹೊಯ್ಸಳರು ಕಟ್ಟಿದರು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A052_add", "qid": "A052", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಚಿತ್ರದುರ್ಗದ ನಾಯಕರು ಕಟ್ಟಿದರು. ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು 9ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಾಣವಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A053_sup", "qid": "A053", "text": "ಮೇಲಿನ ಕೋಟೆಯಲ್ಲಿ 18 ದೇವಸ್ಥಾನಗಳನ್ನು ಕಟ್ಟಲಾಗಿತ್ತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A053_ext", "qid": "A053", "text": "ಮೇಲಿನ ಕೋಟೆಯಲ್ಲಿ 18 ದೇವಸ್ಥಾನಗಳನ್ನು ಕಟ್ಟಳಾಗಿತ್ತು.ಇದರಲ್ಲಿ ಕೆಲವು ಹೆಸರುವಾಸಿಯಾದ ದೇವಸ್ಥಾನಗಳು ಹಿಡಿಂಬೇಶ್ವರ, ಸಂಪಿಗೆ ಸಿದ್ದೇಶ್ವರ, ಏಕನಾಥೆ,ಫಾಲ್ಗುಣೇಶ್ವರ, ಗೋಪಾಲಕೃಷ್ಣ, ಹನುಮಂತನ ದೇವಸ್ಥಾನ, ಸುಬ್ಬರಾಯ ಹಾಗು ನಂದಿ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A053_sub", "qid": "A053", "text": "ಮೇಲಿನ ಕೋಟೆಯಲ್ಲಿ 12 ದೇವಸ್ಥಾನಗಳನ್ನು ಕಟ್ಟಲಾಗಿತ್ತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A053_add", "qid": "A053", "text": "ಮೇಲಿನ ಕೋಟೆಯಲ್ಲಿ 18 ದೇವಸ್ಥಾನಗಳನ್ನು ಕಟ್ಟಲಾಗಿತ್ತು. ಐಹೊಳೆ ಬೆಂಗಳೂರಿನಿಂದ 483 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A054_sup", "qid": "A054", "text": "ಆ ಘಟನೆಗೆ ಸಂಬಂಧಿಸಿದ ಕೆಚ್ಚೆದೆಯ ಮಹಿಳೆ ಓಬವ್ವ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A054_ext", "qid": "A054", "text": "ಈ ಕೋಟೆಯಲ್ಲಿ ನಡೆದ ಮುಖ್ಯವಾದ ಘಟನೆ ಕೆಚ್ಚೆದೆಯ ಮಹಿಳೆಯಾದ ಓಬವ್ವನ ಘಟನೆ.ಇವಳು ಮಹಿಳಾ ಹೋರಾಟಗಾರ್ತಿಯಾಗಿದ್ದಳು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A054_sub", "qid": "A054", "text": "ಆ ಘಟನೆಗೆ ಸಂಬಂಧಿಸಿದ ಕೆಚ್ಚೆದೆಯ ಮಹಿಳೆ ಚೆನ್ನಮ್ಮ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A054_add", "qid": "A054", "text": "ಆ ಘಟನೆಗೆ ಸಂಬಂಧಿಸಿದ ಕೆಚ್ಚೆದೆಯ ಮಹಿಳೆ ಓಬವ್ವ. ಹಂಪೆಯ ಮೊದಲನೆಯ ಹೆಸರು ಪಂಪಾ ಎಂದಾಗಿತ್ತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A055_sup", "qid": "A055", "text": "ಹೈದರಾಲಿ ವೀರ ಮದಕರಿ ನಾಯಕನನ್ನು ಸೋಲಿಸಿದನು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A055_ext", "qid": "A055", "text": "ಕೋಟೆಯಲ್ಲಿ ನಡೆದ ಯುದ್ಧದಲ್ಲಿ ಹೈದರಾಲಿಯು ವೀರ ಮದಕರಿ ನಾಯಕನನ್ನು ಸೋಲಿಸಿದ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A055_sub", "qid": "A055", "text": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ವೀರ ಮದಕರಿ ನಾಯಕನನ್ನು ಸೋಲಿಸಿದನು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A055_add", "qid": "A055", "text": "ಹೈದರಾಲಿ ವೀರ ಮದಕರಿ ನಾಯಕನನ್ನು ಸೋಲಿಸಿದನು. ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಕ್ರಿ.ಶ. 1117ರಲ್ಲಿ ನಿರ್ಮಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A056_sup", "qid": "A056", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆ ಹದಿನೆಂಟನೇ ಶತಮಾನಕ್ಕೆ ಸೇರಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A056_ext", "qid": "A056", "text": "ಚಂದ್ರವಳ್ಳಿ ತೋಟ, ಹಿರಿಯೂರು, ಜೋಗಿಮಟ್ಟಿ,ಕಲ್ಲಿನಕೋಟೆ,ಗಾಯತ್ರಿ ಜಲಾಶಯ, ಇತ್ಯಾದಿ..ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯು ಹದಿನೆಂಟನೇ ಶತಮಾನಕ್ಕೆ ಸೇರಿದೆ.ಈ ಕೋಟೆಯನ್ನು ಕಟ್ಟಿದವರು ಚಿತ್ರದುರ್ಗದ ನಾಯಕರು.ಗ್ರಾನೇಟ್ ಅಥವ ಖನಿಜ ಕಲ್ಲಿನ ಸಹಾಯದಿಂದ ಈ ಕೋಟೆಯನ್ನು ಕಟ್ಟಿದ್ದಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A056_sub", "qid": "A056", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆ ಹನ್ನೆರಡನೇ ಶತಮಾನಕ್ಕೆ ಸೇರಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A056_add", "qid": "A056", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆ ಹದಿನೆಂಟನೇ ಶತಮಾನಕ್ಕೆ ಸೇರಿದೆ. ಲಕ್ಷ್ಮಿನರಸಿಂಹ ಗುಡಿಯ ಏಕಶಿಲಾ ನರಸಿಂಹ ವಿಗ್ರಹ 6.7 ಮೀಟರ್ ಎತ್ತರವಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A057_sup", "qid": "A057", "text": "ಸ್ಥಳೀಯರು ವಾಣಿ ವಿಲಾಸ ಸಾಗರವನ್ನು ಮಾರಿ ಕಣಿವೆ ಡ್ಯಾಮ್ ಎಂದು ಕರೆಯುತ್ತಾರೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A057_ext", "qid": "A057", "text": "ವಾಣಿ ವಿಲಾಸ ಸಾಗರ ಅಣೆಕಟ್ಟು ಇದನ್ನು ಸ್ಥಳೀಯರು ಮಾರಿ ಕಣಿವೆ ಡ್ಯಾಮ್ ಎಂದು ಕೂಡ ಕರೆಯುತ್ತಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A057_sub", "qid": "A057", "text": "ಸ್ಥಳೀಯರು ವಾಣಿ ವಿಲಾಸ ಸಾಗರವನ್ನು ಗಾಯತ್ರಿ ಡ್ಯಾಮ್ ಎಂದು ಕರೆಯುತ್ತಾರೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A057_add", "qid": "A057", "text": "ಸ್ಥಳೀಯರು ವಾಣಿ ವಿಲಾಸ ಸಾಗರವನ್ನು ಮಾರಿ ಕಣಿವೆ ಡ್ಯಾಮ್ ಎಂದು ಕರೆಯುತ್ತಾರೆ. ಐಹೊಳೆಯನ್ನು ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ತೊಟ್ಟಿಲು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A058_sup", "qid": "A058", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಏಳು ಸುತ್ತಿನ ಕೋಟೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A058_ext", "qid": "A058", "text": "ಇದನ್ನು ಕಲ್ಲಿನ ಕೊಟೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ ಹಾಗು ಏಳು ಸುತ್ತಿನ ಕೊಟೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.ಇಲ್ಲಿ 1799 ರಲ್ಲಿ ನಾಯಕರು ಹಾಗು ಹೈದರಾಲಿಯ ನಡುವೆ ಯುದ್ಧ ನಡೆದಿತ್ತು.ಬ್ರಿಟೀಷರು ಇದನ್ನು ಚಿತ್ತಾಲ್ ದುರ್ಗ್ ಎಂದು ಕರೆಯುತ್ತಿದ್ದರು.ಇದು ಚಿತ್ರದುರ್ಗದ ಮೊದಲನೆಯ ಪ್ರವಾಸ ಸ್ಥಳ ಎಂದು ಹೆಸರು ಪಡೆದಿದೆ.ಇದನ್ನು ಉಕ್ಕಿನ ಕೋಟೆ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A058_sub", "qid": "A058", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಐದು ಸುತ್ತಿನ ಕೋಟೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A058_add", "qid": "A058", "text": "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಏಳು ಸುತ್ತಿನ ಕೋಟೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ. ಗೋಲಾಕಾರದ ಗುಂಬಜ್ 39 ಮೀಟರ್ ವ್ಯಾಸವನ್ನು ಹೊಂದಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A059_sup", "qid": "A059", "text": "ಓಬವ್ವ ಒನಕೆಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದು ಶತ್ರು ಸೈನಿಕರನ್ನು ಎದುರಿಸಿದಳು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A059_ext", "qid": "A059", "text": "ಒಂದು ದಿನ ಊಟದ ಸಮಯದಲ್ಲಿ ಮದ್ದ ಹನುಮಪ್ಪ ಎಂಬ ಸೈನಿಕನ ಹೆಂಡತಿಯಾದ ಓಬವ್ವ ಗೋಪುರವನ್ನು ಕಾವಲು ಕಾಯುತ್ತಿದ್ದಳು.ಅವಳು ಕೋಟೆಯ ಬಿರುಕು ಆರಂಭವನ್ನು ಕಾವಲು ಕಾಯುತ್ತಿದ್ದಳು.ಇಲ್ಲಿ ಒಬ್ಬರು ಮಾತ್ರ ರಹಸ್ಯವಾಗಿ ಬರುವಷ್ಟು ಸ್ಥಳವಿತ್ತು.ಇವಳ ಸಾಹಸ ಇಂದು ಒಂದು ಇತಿಹಾಸವಾಗಿ ಜನರ ಮನಸೆಳೆದಿದೆ.ಓಬ್ಬವ್ವ ನೀರು ತರಲು ಹೋದಾಗ ಕೆಲವು ಶತ್ರು ಸೈನಿಕರ ಕೆಳ ಧ್ವನಿಯಲ್ಲಿ ಮಾತಾಡುತ್ತಿರುವುದು ಅವಳಿಗೆ ಕೇಳಿಸಿತು.ಇದನ್ನು ಅರಿತ ಅವಳು ತಕ್ಷಣ ರಹಸ್ಯ ದಾರಿಯಿಂದ ಯಾರಿಗೂ ಕಾಣದ ಹಾಗೆ ಮರೆಯಾದಳು,ಮರೆಯಾಗಿ ಒಂದು ಒನಕೆಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿದಿದು ನಿಂತಳು.ಈ ಸಂಧರ್ಭದಲ್ಲಿ ಅವಳು ಅನೇಕ ಸೈನಿಕರನ್ನು ಸಾಯಿಸಿದಳು.ಮದ್ದ ಹನುಮಪ್ಪನು ಊಟ ಮುಗಿಸಿ ಬರುವಷ್ಟರಲ್ಲಿ ಅನೇಕ ಶತ್ರು ಸೈನಿಕರನ್ನು ಕೊಂದು ರಕ್ತದ ಒಣಕೆಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದು ಸತ್ತ ಹೆಣಗಳ ಸುತ್ತ ನಿಂತಿದ್ದಳು.ಮದ್ದಪ್ಪ ನಾಯಕ ತುತ್ತೂರಿ ಊದಿ ಎಲ್ಲ ಸೈನಿಕರನ್ನು ಕರೆದನು ನಂತರ ಉಳಿದ ಶತ್ರು ಸೈನಿಕರನ್ನು ಕೊಲ್ಲಲಾರಂಭಿಸಿದರು.ಇವಳ ಈ ಸಾಹಸ ಆ ದಿನ ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಹೈದರಾಲಿಯ ಸೈನಿಕರ ದಾಳಿಯಿಂದ ನಿಷೇಧಿಸಿತು.ಅವಳ ಈ ಸಾಹಸಕ್ಕೆ ಚಿತ್ರದುರ್ಗದ ಅಧಿಕಾರಿಗಳ ಕಛೇರಿಯ ಮುಂದೆ ಅವಳ ಪ್ರಭಾವಶಾಲಿ ಪ್ರತಿಮೆಯನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿತ್ತು.ಚಿತ್ರದುರ್ಗದ ಕ್ರೀಡಾಂಗಣಕ್ಕೆ ಅವಳ ಹೆಸರು ಇಡಲಾಗಿತ್ತು.ಇವಳ ಈ ಸಾಹಸ ಇತಿಹಾಸದಲ್ಲಿ ಒಣಕೆ ಓಬವ್ವನ ಘಟನೆಯೆಂದು ಹೆಸರುವಾಸಿಯಾಗಿದೆ ಹಾಗು ಆ ರಹಸ್ಯ ಸ್ಥಳಕ್ಕೆ ಒನಕೆ ಕಿಂಡಿ ಎಂದು ಕರೆಯಲಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A059_sub", "qid": "A059", "text": "ಓಬವ್ವ ಕತ್ತಿಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದು ಶತ್ರು ಸೈನಿಕರನ್ನು ಎದುರಿಸಿದಳು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A059_add", "qid": "A059", "text": "ಓಬವ್ವ ಒನಕೆಯನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದು ಶತ್ರು ಸೈನಿಕರನ್ನು ಎದುರಿಸಿದಳು. ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಷಾ 1627ರಲ್ಲಿ ತಂದೆಯ ನಂತರ ಸಿಂಹಾಸನವನ್ನೇರಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A060_sup", "qid": "A060", "text": "ಹಳೇಬೀಡು ಹಾಸನದಿಂದ 30 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A060_ext", "qid": "A060", "text": "ಕಾರು -- ಹಳೇಬೀಡು, ಜಿಲ್ಲಾಕೇಂದ್ರವಾದ ಹಾಸನ ದಿಂದ 30 ಕಿ.ಮೀ. ದೂರದಲ್ಲಿದ್ದು ಇಲ್ಲಿಗೆ ತಲುಪಲು ಎರಡು ಮಾರ್ಗಗಳು ಚಾಲ್ತಿಯಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A060_sub", "qid": "A060", "text": "ಹಳೇಬೀಡು ಹಾಸನದಿಂದ 60 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A060_add", "qid": "A060", "text": "ಹಳೇಬೀಡು ಹಾಸನದಿಂದ 30 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ಪ್ರಧಾನ ಕೊಠಡಿಯಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಶಬ್ದವೂ ಏಳು ಬಾರಿ ಪ್ರತಿಧ್ವನಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A061_sup", "qid": "A061", "text": "ಹಳೇಬೀಡು ಬೇಲೂರಿನಿಂದ 16 ಕಿಲೋಮೀಟರ್ ಅಂತರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A061_ext", "qid": "A061", "text": "ಮಾರ್ಗ.ತಾಲ್ಲೂಕು ಕೇಂದ್ರವಾದ ಬೇಲೂರಿನಿಂದ 16 ಕಿ.ಮೀ. ಅಂತರದಲ್ಲಿದ್ದು ಬೇಲೂರು-ಹೆಬ್ಬಾಳು ಮಾರ್ಗವಾಗಿ ತಲುಪಬಹುದು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A061_sub", "qid": "A061", "text": "ಹಳೇಬೀಡು ಬೇಲೂರಿನಿಂದ 61 ಕಿಲೋಮೀಟರ್ ಅಂತರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A061_add", "qid": "A061", "text": "ಹಳೇಬೀಡು ಬೇಲೂರಿನಿಂದ 16 ಕಿಲೋಮೀಟರ್ ಅಂತರದಲ್ಲಿದೆ. ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಹೊಯ್ಸಳ ದೊರೆ ವಿಷ್ಣುವರ್ಧನನು ನಿರ್ಮಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A062_sup", "qid": "A062", "text": "ಹಳೇಬೀಡಿನ ಕೆರೆ 1200 ಎಕರೆಗೂ ಹೆಚ್ಚು ವ್ಯಾಪ್ತಿ ಹೊಂದಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A062_ext", "qid": "A062", "text": "ಈ ಕೆರೆಯು 1200 ಎಕರೆಗೂ ಮೀರಿ ವ್ಯಾಪ್ತಿಯನ್ನು ಹೊಂದಿದ್ದು ಈಗಲೂ ಕೆರೆಯು ನೀರಿನಿಂದ ತುಂಬಿಕೊಂಡಾಗ ಸಮುದ್ರದಂತೆ ತೋರುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A062_sub", "qid": "A062", "text": "ಹಳೇಬೀಡಿನ ಕೆರೆ 2100 ಎಕರೆಗೂ ಹೆಚ್ಚು ವ್ಯಾಪ್ತಿ ಹೊಂದಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A062_add", "qid": "A062", "text": "ಹಳೇಬೀಡಿನ ಕೆರೆ 1200 ಎಕರೆಗೂ ಹೆಚ್ಚು ವ್ಯಾಪ್ತಿ ಹೊಂದಿದೆ. ಬೇಲೂರಿನ ದೇವಾಲಯವನ್ನು ಹೊಯ್ಸಳ ದೊರೆ ವಿಷ್ಣುವರ್ಧನನು ನಿರ್ಮಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A063_sup", "qid": "A063", "text": "ಪುಷ್ಪಗಿರಿಯ ಮಲ್ಲಿಕಾರ್ಜುನ ದೇವಾಲಯವನ್ನು ಕರ್ನಾಟಕದ ಶ್ರೀಶೈಲ ಎನ್ನುತ್ತಾರೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A063_ext", "qid": "A063", "text": "ಇದನ್ನು ಕರ್ನಾಟಕದ ಶ್ರೀಶೈಲ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A063_sub", "qid": "A063", "text": "ಪುಷ್ಪಗಿರಿಯ ಮಲ್ಲಿಕಾರ್ಜುನ ದೇವಾಲಯವನ್ನು ಕರ್ನಾಟಕದ ಕಾಶಿ ಎನ್ನುತ್ತಾರೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A063_add", "qid": "A063", "text": "ಪುಷ್ಪಗಿರಿಯ ಮಲ್ಲಿಕಾರ್ಜುನ ದೇವಾಲಯವನ್ನು ಕರ್ನಾಟಕದ ಶ್ರೀಶೈಲ ಎನ್ನುತ್ತಾರೆ. ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಷಾ 1627ರಲ್ಲಿ ತಂದೆಯ ನಂತರ ಸಿಂಹಾಸನವನ್ನೇರಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A064_sup", "qid": "A064", "text": "ವಸ್ತುಸಂಗ್ರಹಾಲಯದ ಪ್ರತಿ ಭೇಟಿಗೆ 20 ರೂಪಾಯಿ ಶುಲ್ಕ ವಿಧಿಸಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A064_ext", "qid": "A064", "text": "ನಾವು ಇಲ್ಲಿ ವಸ್ತುಸಂಗ್ರಹಾಲಯವನ್ನು ನೋಡಬಹುದು ಮತ್ತು ಪ್ರತಿ ಭೇಟಿಗೆ INR 20 ಶುಲ್ಕ ವಿಧಿಸಲಾಗುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A064_sub", "qid": "A064", "text": "ವಸ್ತುಸಂಗ್ರಹಾಲಯದ ಪ್ರತಿ ಭೇಟಿಗೆ 50 ರೂಪಾಯಿ ಶುಲ್ಕ ವಿಧಿಸಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A064_add", "qid": "A064", "text": "ವಸ್ತುಸಂಗ್ರಹಾಲಯದ ಪ್ರತಿ ಭೇಟಿಗೆ 20 ರೂಪಾಯಿ ಶುಲ್ಕ ವಿಧಿಸಲಾಗುತ್ತದೆ. ಬ್ರಿಟಿಷ್ ಇಂಜಿನಿಯರ್ ಹೆನ್ರಿ ಇರ್ವಿನ್ ಅವರನ್ನು ಅರಮನೆ ಕಟ್ಟಲು ನೇಮಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A065_sup", "qid": "A065", "text": "ಪ್ರತಿ ವರ್ಷ ಮಾರ್ಚ್ 23ರಂದು ಸೂರ್ಯನ ಬೆಳಕು ನಾರಾಯಣನನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A065_ext", "qid": "A065", "text": "ತ್ರಿಕೂಟಾಚಲ ದೇವಾಲಯ ಎಂದು ಕರೆಯುವ ಈ ದೇವಾಲಯದ ಮತ್ತೊಂದು ವಿಶೇಷ ಎಂದರೆ ಪ್ರತಿ ಮಾರ್ಚ್ 23ರಂದು ಸಪ್ತ ಬಾಗಿಲನ್ನು ದಾಳಿ ಸೂರ್ಯನ ಬೆಳಕು ನಾರಾಯಣದ ಸ್ಪರ್ಶ ಮಾಡುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A065_sub", "qid": "A065", "text": "ಪ್ರತಿ ವರ್ಷ ಮಾರ್ಚ್ 21ರಂದು ಸೂರ್ಯನ ಬೆಳಕು ನಾರಾಯಣನನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A065_add", "qid": "A065", "text": "ಪ್ರತಿ ವರ್ಷ ಮಾರ್ಚ್ 23ರಂದು ಸೂರ್ಯನ ಬೆಳಕು ನಾರಾಯಣನನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ. 2ನೇ ವಿಕ್ರಮಾದಿತ್ಯನು ಪಲ್ಲವರನ್ನು ಸೋಲಿಸಿ ಕಂಚಿಯಲ್ಲಿ ಕನ್ನಡ ಶಾಸನ ನೆಡೆಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A066_sup", "qid": "A066", "text": "ಹಾಸನ ಮತ್ತು ಅರಸೀಕೆರೆ ಹಳೇಬೀಡಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣಗಳು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A066_ext", "qid": "A066", "text": "ರೈಲು -- ಹಾಸನ(30) ಮತ್ತು ಅರಸೀಕೆರೆ(38 ಕಿ.ಮೀ.) ಹತ್ತಿರದ ರೈಲುನಿಲ್ದಾಣಗಳು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A066_sub", "qid": "A066", "text": "ಹಾಸನ ಮತ್ತು ಚಿಕ್ಕಮಗಳೂರು ಹಳೇಬೀಡಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣಗಳು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A066_add", "qid": "A066", "text": "ಹಾಸನ ಮತ್ತು ಅರಸೀಕೆರೆ ಹಳೇಬೀಡಿಗೆ ಹತ್ತಿರದ ರೈಲು ನಿಲ್ದಾಣಗಳು. ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಚಿತ್ರದುರ್ಗದ ನಾಯಕರು ಕಟ್ಟಿದರು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A067_sup", "qid": "A067", "text": "ಹಳೇಬೀಡು ಬೆಂಗಳೂರಿನಿಂದ 225 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A067_ext", "qid": "A067", "text": "ಬೆಂಗಳೂರಿನಿಂದ 225 ಕಿ.ಮೀ. ಮತ್ತು ಮಂಗಳೂರಿನಿಂದ 185 ಕಿ.ಮೀ.ಅಂತರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A067_sub", "qid": "A067", "text": "ಹಳೇಬೀಡು ಬೆಂಗಳೂರಿನಿಂದ 252 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A067_add", "qid": "A067", "text": "ಹಳೇಬೀಡು ಬೆಂಗಳೂರಿನಿಂದ 225 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ಗೋಲ ಗುಂಬಜ್‌ನ ತಳಹದಿ 205 ಅಡಿಗಳ ಚಚ್ಚೌಕವಾಗಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A068_sup", "qid": "A068", "text": "ಹಂಪೆ 1336ರಿಂದ 1565ರವರೆಗೆ ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ರಾಜಧಾನಿಯಾಗಿತ್ತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A068_ext", "qid": "A068", "text": "1336ರಿಂದ 1565ರವರೆಗೆ (1336-1565) ಇದು ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ರಾಜಧಾನಿ ಆಗಿತ್ತು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A068_sub", "qid": "A068", "text": "ಹಂಪೆ 1363ರಿಂದ 1565ರವರೆಗೆ ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ರಾಜಧಾನಿಯಾಗಿತ್ತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A068_add", "qid": "A068", "text": "ಹಂಪೆ 1336ರಿಂದ 1565ರವರೆಗೆ ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ರಾಜಧಾನಿಯಾಗಿತ್ತು. ಹಳೇಬೀಡು ಬೆಂಗಳೂರಿನಿಂದ 225 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A069_sup", "qid": "A069", "text": "ಯುನೆಸ್ಕೋ ಹಂಪೆಯನ್ನು 1986ರಲ್ಲಿ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣವೆಂದು ಘೋಷಿಸಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A069_ext", "qid": "A069", "text": "ಹಂಪೆಯನ್ನು ಯುನೆಸ್ಕೋ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣ ಎಂದು 1986ರಂದು ಘೋಷಿಸಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A069_sub", "qid": "A069", "text": "ಯುನೆಸ್ಕೋ ಹಂಪೆಯನ್ನು 1987ರಲ್ಲಿ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣವೆಂದು ಘೋಷಿಸಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A069_add", "qid": "A069", "text": "ಯುನೆಸ್ಕೋ ಹಂಪೆಯನ್ನು 1986ರಲ್ಲಿ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣವೆಂದು ಘೋಷಿಸಿತು. ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು 9ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಾಣವಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A070_sup", "qid": "A070", "text": "ಹಂಪೆಯ ಮೊದಲನೆಯ ಹೆಸರು ಪಂಪಾ ಎಂದಾಗಿತ್ತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A070_ext", "qid": "A070", "text": "ಹಂಪಿಯ ಮೊದಲನೆ ಹೆಸರು 'ಪಂಪಾ' ಎಂದಿತ್ತು.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A070_sub", "qid": "A070", "text": "ಹಂಪೆಯ ಮೊದಲನೆಯ ಹೆಸರು ಕಿಷ್ಕಿಂಧೆ ಎಂದಾಗಿತ್ತು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A070_add", "qid": "A070", "text": "ಹಂಪೆಯ ಮೊದಲನೆಯ ಹೆಸರು ಪಂಪಾ ಎಂದಾಗಿತ್ತು. ಪ್ರಧಾನ ಕೊಠಡಿಯಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಶಬ್ದವೂ ಏಳು ಬಾರಿ ಪ್ರತಿಧ್ವನಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A071_sup", "qid": "A071", "text": "13 ಕಿಲೋಮೀಟರ್ ದೂರದ ಹೊಸಪೇಟೆ ಹಂಪೆಗೆ ಅತಿ ಹತ್ತಿರದ ತಾಲ್ಲೂಕು ಕೇಂದ್ರ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A071_ext", "qid": "A071", "text": "ದೂರದಲ್ಲಿರುವ ಹೊಸಪೇಟೆ ಇಲ್ಲಿಗೆ ಅತಿ ಹತ್ತಿರದ ತಾಲ್ಲೂಕು ಕೇಂದ್ರ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A071_sub", "qid": "A071", "text": "13 ಕಿಲೋಮೀಟರ್ ದೂರದ ಬಳ್ಳಾರಿ ಹಂಪೆಗೆ ಅತಿ ಹತ್ತಿರದ ತಾಲ್ಲೂಕು ಕೇಂದ್ರ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A071_add", "qid": "A071", "text": "13 ಕಿಲೋಮೀಟರ್ ದೂರದ ಹೊಸಪೇಟೆ ಹಂಪೆಗೆ ಅತಿ ಹತ್ತಿರದ ತಾಲ್ಲೂಕು ಕೇಂದ್ರ. ಆ ಘಟನೆಗೆ ಸಂಬಂಧಿಸಿದ ಕೆಚ್ಚೆದೆಯ ಮಹಿಳೆ ಓಬವ್ವ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A072_sup", "qid": "A072", "text": "ಲಕ್ಷ್ಮಿನರಸಿಂಹ ಗುಡಿಯ ಏಕಶಿಲಾ ನರಸಿಂಹ ವಿಗ್ರಹ 6.7 ಮೀಟರ್ ಎತ್ತರವಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A072_ext", "qid": "A072", "text": "ಶ್ರೀ ಲಕ್ಷ್ಮಿನರಸಿಂಹ ಗುಡಿಯಲ್ಲಿ, 6.7ಮೀ. ಎತ್ತರವಿರುವ ಒಂದೆ ಕಲ್ಲಿನಲ್ಲಿ ಕೆತ್ತಲಾದ, ನರಸಿಂಹನ(ಭಗವಾನ ವಿಷ್ಣುವಿನ ಅವತಾರ) ವಿಗ್ರಹವು ಆದಿಶೇಷನ(ಎಳು ಹೆಡೆಯ ಸರ್ಪ) ಮೇಲೆ ವಿಶ್ರಮಿಸುವ ಭಂಗಿಯಲ್ಲಿದ್ದು, ಇಲ್ಲಿಗೆ ಬರುವ ಪ್ರವಾಸಿಗರಲ್ಲಿ ಹೆಸರುವಾಸಿಯಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A072_sub", "qid": "A072", "text": "ಲಕ್ಷ್ಮಿನರಸಿಂಹ ಗುಡಿಯ ಏಕಶಿಲಾ ನರಸಿಂಹ ವಿಗ್ರಹ 4.5 ಮೀಟರ್ ಎತ್ತರವಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A072_add", "qid": "A072", "text": "ಲಕ್ಷ್ಮಿನರಸಿಂಹ ಗುಡಿಯ ಏಕಶಿಲಾ ನರಸಿಂಹ ವಿಗ್ರಹ 6.7 ಮೀಟರ್ ಎತ್ತರವಿದೆ. ಹಳೇಬೀಡು ಬೇಲೂರಿನಿಂದ 16 ಕಿಲೋಮೀಟರ್ ಅಂತರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A073_sup", "qid": "A073", "text": "ರಂಗಮಂಟಪವನ್ನು ಕ್ರಿ.ಶ. 1510ರಲ್ಲಿ ಕೃಷ್ಣದೇವರಾಯರು ನಿರ್ಮಿಸಿದರು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A073_ext", "qid": "A073", "text": "ಕ್ರಿ.ಶ.1510 ರಲ್ಲಿ, ಕೃಷ್ಣದೇವರಾಯರಿಂದ, ರಂಗಮಂಟಪವು ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿದ್ದು ವಿಜಯನಗರದ ಶೈಲಿಯ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಸೂಚಿಸುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A073_sub", "qid": "A073", "text": "ರಂಗಮಂಟಪವನ್ನು ಕ್ರಿ.ಶ. 1510ರಲ್ಲಿ ಹರಿಹರರು ನಿರ್ಮಿಸಿದರು.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A073_add", "qid": "A073", "text": "ರಂಗಮಂಟಪವನ್ನು ಕ್ರಿ.ಶ. 1510ರಲ್ಲಿ ಕೃಷ್ಣದೇವರಾಯರು ನಿರ್ಮಿಸಿದರು. ಬಾದಾಮಿ ಚಾಲುಕ್ಯರ ಸಾಮ್ರಾಜ್ಯ ಕ್ರಿ.ಶ. 753ರಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A074_sup", "qid": "A074", "text": "ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯದ ಗೋಪುರ 50 ಮೀಟರ್ ಎತ್ತರವಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A074_ext", "qid": "A074", "text": "50 ಮೀ. ಎತ್ತರದ ಗೋಪುರವನ್ನು ಹೊಂದಿರುವ ಈ ದೇವಾಲಯವು ತುಂಗಭದ್ರ ನದಿಯ ದಕ್ಷಿಣ ದಡದಲ್ಲಿರುವ ಹೇಮಕೂಟ ಬೆಟ್ಟದ ಕೆಳಭಾಗದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A074_sub", "qid": "A074", "text": "ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯದ ಗೋಪುರ 30 ಮೀಟರ್ ಎತ್ತರವಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A074_add", "qid": "A074", "text": "ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯದ ಗೋಪುರ 50 ಮೀಟರ್ ಎತ್ತರವಿದೆ. ಶ್ರೀರಂಗಪಟ್ಟಣವು ಮಂಡ್ಯ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A075_sup", "qid": "A075", "text": "ಆನೆಗುಂದಿ ಹಂಪಿಯಿಂದ 10 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿ ತುಂಗಭದ್ರಾ ನದಿಯ ಉತ್ತರ ದಡದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A075_ext", "qid": "A075", "text": "ಆನೆಗುಂಡಿ ಹಳ್ಳಿಯು ಹಂಪಿಯಿಂದ 10 ಕಿ.ಮೀ ದೂರದಲ್ಲಿದ್ದು, ತುಂಗಭದ್ರಾ ನದಿಯ ಉತ್ತರ ಭಾಗದ ದಡದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A075_sub", "qid": "A075", "text": "ಆನೆಗುಂದಿ ಹಂಪಿಯಿಂದ 25 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿ ತುಂಗಭದ್ರಾ ನದಿಯ ಉತ್ತರ ದಡದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A075_add", "qid": "A075", "text": "ಆನೆಗುಂದಿ ಹಂಪಿಯಿಂದ 10 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿ ತುಂಗಭದ್ರಾ ನದಿಯ ಉತ್ತರ ದಡದಲ್ಲಿದೆ. ಗೊಮ್ಮಟೇಶ್ವರನು ಆದಿತೀರ್ಥಂಕರ ವೃಷಭನಾಥನ ಕಿರಿಯ ಪುತ್ರ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A076_sup", "qid": "A076", "text": "ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟವನ್ನು ಹನುಮಂತನ ಹುಟ್ಟು ಸ್ಥಳವೆಂದು ನಂಬಲಾಗಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A076_ext", "qid": "A076", "text": "ಈ ಬೆಟ್ಟವನ್ನು ದೇವರಾದ ಹನುಮಂತನ ಹುಟ್ಟು ಸ್ಥಳವೆಂದು ನಂಬಲಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A076_sub", "qid": "A076", "text": "ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟವನ್ನು ಸುಗ್ರೀವನ ಹುಟ್ಟು ಸ್ಥಳವೆಂದು ನಂಬಲಾಗಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A076_add", "qid": "A076", "text": "ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟವನ್ನು ಹನುಮಂತನ ಹುಟ್ಟು ಸ್ಥಳವೆಂದು ನಂಬಲಾಗಿದೆ. ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಏಳು ಸುತ್ತಿನ ಕೋಟೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A077_sup", "qid": "A077", "text": "ಕ್ವೀನ್ಸ್ ಪ್ಯಾಲೇಸ್ 46*29 ಮೀಟರ್ ಅಳತೆ ಹೊಂದಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A077_ext", "qid": "A077", "text": "ಕ್ವೀನ್ಸ ಪ್ಯಾಲೇಸ್ 46*29 ಮೀ. ಅಳತೆ ಹೊಂದಿದ್ದು ಕಟ್ಟಿಗೆ ಹಾಗು ಇತರೆ ಸಾಮಗ್ರಿಗಳಿಂದ ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿದೆ.ಇತಿಹಾಸಕಾರರ ಪ್ರಕಾರ, ಈ ಸ್ಥಳವು ಕೇವಲ ಮಹಿಳೆಯರಿಗಾಗಿ ಮಾತ್ರ ಮೀಸಲಾಗಿದ್ದುದರಿಂದ, ಇದರ ರಕ್ಷಣೆಯು ನಪುಂಸಕ ಸೈನಿಕರಿಂದ ಮಾಡಲ್ಪಡುತ್ತಿತ್ತು.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A077_sub", "qid": "A077", "text": "ಕ್ವೀನ್ಸ್ ಪ್ಯಾಲೇಸ್ 64*29 ಮೀಟರ್ ಅಳತೆ ಹೊಂದಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A077_add", "qid": "A077", "text": "ಕ್ವೀನ್ಸ್ ಪ್ಯಾಲೇಸ್ 46*29 ಮೀಟರ್ ಅಳತೆ ಹೊಂದಿದೆ. ದೇವಾಲಯದಲ್ಲಿ ಒಟ್ಟು 48 ಕಂಬಗಳಿದ್ದು ಎಲ್ಲವೂ ವಿಶಿಷ್ಟ ಕೆತ್ತನೆ ಹೊಂದಿವೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A078_sup", "qid": "A078", "text": "ಲೊಟಸ್ ಮಹಲ್ ಇಂಡೊ-ಇಸ್ಲಾಮಿಕ್ ಮಾದರಿಯ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಹೊಂದಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A078_ext", "qid": "A078", "text": "ಇಂಡೊ-ಇಸ್ಲಾಮಿಕ್ ಮಾದರಿಯ ವಾಸ್ತುಶಿಲ್ಪವುಳ್ಳ ಲೊಟಸ್ ಪ್ಯಾಲೇಸ್ ರಾಜ ಮಹಿಳೆಯರು ಸಂಧಿಸಿ ದಿನಕಳೆಯುವ ಸ್ಥಳವಾಗಿತ್ತು.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A078_sub", "qid": "A078", "text": "ಲೊಟಸ್ ಮಹಲ್ ದ್ರಾವಿಡ ಮಾದರಿಯ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಹೊಂದಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "dev"}
+{"rid": "A078_add", "qid": "A078", "text": "ಲೊಟಸ್ ಮಹಲ್ ಇಂಡೊ-ಇಸ್ಲಾಮಿಕ್ ಮಾದರಿಯ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಹೊಂದಿದೆ. ಹಳೇಬೀಡಿನ ಕೆರೆ 1200 ಎಕರೆಗೂ ಹೆಚ್ಚು ವ್ಯಾಪ್ತಿ ಹೊಂದಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A079_sup", "qid": "A079", "text": "ಸಾಸಿವೆಕಾಳು ಗಣಪತಿ ವಿಗ್ರಹವು 8 ಅಡಿ ಉದ್ದವಾಗಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A079_ext", "qid": "A079", "text": "ಸಾಸಿವೆ ಕಾಳುಗಳನ್ನು ನೆನಪಿಗೆ ತರುವಂತಹ, ಇಲ್ಲಿರುವ ಜನಪ್ರಿಯ ಗಣಪತಿ ವಿಗ್ರಹವು 8 ಅಡಿ ಉದ್ದವಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A079_sub", "qid": "A079", "text": "ಸಾಸಿವೆಕಾಳು ಗಣಪತಿ ವಿಗ್ರಹವು 15 ಅಡಿ ಉದ್ದವಾಗಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A079_add", "qid": "A079", "text": "ಸಾಸಿವೆಕಾಳು ಗಣಪತಿ ವಿಗ್ರಹವು 8 ಅಡಿ ಉದ್ದವಾಗಿದೆ. ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಏಳು ಸುತ್ತಿನ ಕೋಟೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A080_sup", "qid": "A080", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣವು ಮಂಡ್ಯ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A080_ext", "qid": "A080", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣ, ಕರ್ನಾಟಕದ ಮಂಡ್ಯ ಜಿಲ್ಲೆಯ ಒಂದು ಪ್ರಮುಖ ಐತಿಹಾಸಿಕ, ಸಾಂಸ್ಕೃತಿಕ ಹಾಗು ಧಾರ್ಮಿಕ ಮಹತ್ವ ಹೊಂದಿರುವ ಪಟ್ಟಣವಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A080_sub", "qid": "A080", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣವು ಹಾಸನ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A080_add", "qid": "A080", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣವು ಮಂಡ್ಯ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ. ಹೈದರಾಲಿ ವೀರ ಮದಕರಿ ನಾಯಕನನ್ನು ಸೋಲಿಸಿದನು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A081_sup", "qid": "A081", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣ ಮೈಸೂರಿನಿಂದ 13 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A081_ext", "qid": "A081", "text": "ಮೈಸೂರು ನಗರದಿಂದ 13 ಕಿ.ಮೀ. , ಮಂಡ್ಯ ನಗರದಿಂದ 25 ಕಿ ಮೀ ದೂರದಲ್ಲಿರುವ ಶ್ರೀರಂಗಪಟ್ಟಣ ಮಂಡ್ಯ ಜಿಲ್ಲೆಯ ಗಡಿಯಲ್ಲಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A081_sub", "qid": "A081", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣ ಮೈಸೂರಿನಿಂದ 31 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A081_add", "qid": "A081", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣ ಮೈಸೂರಿನಿಂದ 13 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ಮೇಲಿನ ಕೋಟೆಯಲ್ಲಿ 18 ದೇವಸ್ಥಾನಗಳನ್ನು ಕಟ್ಟಲಾಗಿತ್ತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A082_sup", "qid": "A082", "text": "ಕಾವೇರಿ ನದಿ ಪೂರ್ವವಾಹಿನಿ ಮತ್ತು ಪಶ್ಚಿಮವಾಹಿನಿಗಳಾಗಿ ಕವಲೊಡೆದು ಹರಿಯುವುದರಿಂದ ಅದು ದ್ವೀಪದಂತಿದೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A082_ext", "qid": "A082", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣದಲ್ಲಿ ಕಾವೇರಿ ನದಿಯು ಪೂರ್ವವಾಹಿನಿ ಹಾಗು ಪಶ್ಚಿಮವಾಹಿನಿಗಳಾಗಿ ಕವಲೊಡೆದು ಹರಿಯುತ್ತದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A082_sub", "qid": "A082", "text": "ಹೇಮಾವತಿ ನದಿ ಪೂರ್ವವಾಹಿನಿ ಮತ್ತು ಪಶ್ಚಿಮವಾಹಿನಿಗಳಾಗಿ ಕವಲೊಡೆದು ಹರಿಯುವುದರಿಂದ ಅದು ದ್ವೀಪದಂತಿದೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A082_add", "qid": "A082", "text": "ಕಾವೇರಿ ನದಿ ಪೂರ್ವವಾಹಿನಿ ಮತ್ತು ಪಶ್ಚಿಮವಾಹಿನಿಗಳಾಗಿ ಕವಲೊಡೆದು ಹರಿಯುವುದರಿಂದ ಅದು ದ್ವೀಪದಂತಿದೆ. ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟವನ್ನು ಹನುಮಂತನ ಹುಟ್ಟು ಸ್ಥಳವೆಂದು ನಂಬಲಾಗಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A083_sup", "qid": "A083", "text": "ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು ಹೊಯ್ಸಳ ಮತ್ತು ವಿಜಯನಗರ ಶೈಲಿಗಳ ಸಂಯುಕ್ತ ವಾಸ್ತುಶಿಲ್ಪಕ್ಕೆ ಉದಾಹರಣೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A083_ext", "qid": "A083", "text": "ಅದರ ಫಲವಾಗಿ ಈಗ ಈ ದೇವಾಲಯವು ಹೊಯ್ಸಳ ಮತ್ತು ವಿಜಯನಗರ ಶೈಲಿಯ ಸಂಯುಕ್ತ ವಾಸ್ತುಶಿಲ್ಪಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿ ನಿಂತಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A083_sub", "qid": "A083", "text": "ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು ಚಾಲುಕ್ಯ ಮತ್ತು ವಿಜಯನಗರ ಶೈಲಿಗಳ ಸಂಯುಕ್ತ ವಾಸ್ತುಶಿಲ್ಪಕ್ಕೆ ಉದಾಹರಣೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A083_add", "qid": "A083", "text": "ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು ಹೊಯ್ಸಳ ಮತ್ತು ವಿಜಯನಗರ ಶೈಲಿಗಳ ಸಂಯುಕ್ತ ವಾಸ್ತುಶಿಲ್ಪಕ್ಕೆ ಉದಾಹರಣೆ. ಪಿಸುಗುಟ್ಟುವ ಶಾಲೆಯಲ್ಲಿ ಸಣ್ಣ ಶಬ್ದವೂ 37 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A084_sup", "qid": "A084", "text": "ಶಸ್ತ್ರಾಗಾರವನ್ನು ಮೂಲ ಸ್ಥಳದಿಂದ 130 ಮೀಟರ್ ದೂರಕ್ಕೆ ಸ್ಥಳಾಂತರಿಸಲಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "dev"}
+{"rid": "A084_ext", "qid": "A084", "text": "200 ವರ್ಷಗಳ ಹಿಂದಿನ, ಟಿಪ್ಪು ಸುಲ್ತಾನ್‌ ಕಾಲದ ಶಸ್ತ್ರಾಗಾರ ಸ್ಮಾರಕವನ್ನು ಮೂಲ ಸ್ಥಳದಿಂದ 130 ಮೀಟರ್‌ ದೂರದ ಮತ್ತೊಂದು ಸ್ಥಳಕ್ಕೆ ಲವಲೇಶವೂ ಮುಕ್ಕಾಗದಂತೆ ಅಮೆರಿಕದ ವುಲ್ಫೆ ಮತ್ತು ನಮ್ಮದೇ ದೇಶದ ಪಿಎಸ್‌ಎಲ್‌ ಕಂಪೆನಿಗಳು, ಸ್ಥಳಾಂತರಿಸಿವೆ.", "label": 0, "rtype": "supported_extractive", "split": "dev"}
+{"rid": "A084_sub", "qid": "A084", "text": "ಶಸ್ತ್ರಾಗಾರವನ್ನು ಮೂಲ ಸ್ಥಳದಿಂದ 310 ಮೀಟರ್ ದೂರಕ್ಕೆ ಸ್ಥಳಾಂತರಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "dev"}
+{"rid": "A084_add", "qid": "A084", "text": "ಶಸ್ತ್ರಾಗಾರವನ್ನು ಮೂಲ ಸ್ಥಳದಿಂದ 130 ಮೀಟರ್ ದೂರಕ್ಕೆ ಸ್ಥಳಾಂತರಿಸಲಾಯಿತು. ಐಹೊಳೆಯನ್ನು ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ತೊಟ್ಟಿಲು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "dev"}
+{"rid": "A085_sup", "qid": "A085", "text": "ಶಸ್ತ್ರಾಗಾರ ಸ್ಥಳಾಂತರಕ್ಕೆ ಒಟ್ಟು 13.6 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A085_ext", "qid": "A085", "text": "ಈ ಸ್ಮಾರಕ ಸ್ಥಳಾಂತರಕ್ಕೆ ಒಟ್ಟು 13.6 ಕೋಟಿ ವೆಚ್ಚವಾಗಿದ್ದು, ಸಂಪೂರ್ಣ ವೆಚ್ಚವನ್ನು ರೈಲ್ವೆ ಇಲಾಖೆಯೇ ಭರಿಸಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A085_sub", "qid": "A085", "text": "ಶಸ್ತ್ರಾಗಾರ ಸ್ಥಳಾಂತರಕ್ಕೆ ಒಟ್ಟು 31.6 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A085_add", "qid": "A085", "text": "ಶಸ್ತ್ರಾಗಾರ ಸ್ಥಳಾಂತರಕ್ಕೆ ಒಟ್ಟು 13.6 ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಯಿತು. ಹಳೇಬೀಡು ಹಾಸನದಿಂದ 30 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A086_sup", "qid": "A086", "text": "ಸಂಗಮದಲ್ಲಿ ಉತ್ತರ ಕಾವೇರಿ, ದಕ್ಷಿಣ ಕಾವೇರಿ ಮತ್ತು ಲೋಕಪಾವನಿ ನದಿಗಳು ಕೂಡುತ್ತವೆ.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A086_ext", "qid": "A086", "text": "ಶ್ರೀರಂಗಪಟ್ಟಣದ ಸಂಗಮ - ಇಲ್ಲಿ ಉತ್ತರ ಕಾವೇರಿ, ದಕ್ಷಿಣ ಕಾವೇರಿ ಮತ್ತು ಲೋಕಪಾವನಿ ನದಿಗಳು ಕೂಡುವ ಸಂಗಮವಿದ್ದು ನೋಡಲು ಯೋಗ್ಯವಾದ ಸ್ಥಳವಾಗಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A086_sub", "qid": "A086", "text": "ಸಂಗಮದಲ್ಲಿ ಉತ್ತರ ಕಾವೇರಿ, ದಕ್ಷಿಣ ಕಾವೇರಿ ಮತ್ತು ಹೇಮಾವತಿ ನದಿಗಳು ಕೂಡುತ್ತವೆ.", "label": 1, "rtype": "halluc_entity_substitution", "split": "test"}
+{"rid": "A086_add", "qid": "A086", "text": "ಸಂಗಮದಲ್ಲಿ ಉತ್ತರ ಕಾವೇರಿ, ದಕ್ಷಿಣ ಕಾವೇರಿ ಮತ್ತು ಲೋಕಪಾವನಿ ನದಿಗಳು ಕೂಡುತ್ತವೆ. ಶ್ರವಣಬೆಳಗೊಳ ಬೆಂಗಳೂರಿನಿಂದ 148 ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "A087_sup", "qid": "A087", "text": "ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು 9ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಾಣವಾಯಿತು.", "label": 0, "rtype": "supported_abstractive", "split": "test"}
+{"rid": "A087_ext", "qid": "A087", "text": "ಈ ಊರು ಇಲ್ಲಿ 9ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಾಣವಾದ ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯದಿಂದಾಗಿ ಶ್ರೀರಂಗಪಟ್ಟಣ ಎಂಬ ಹೆಸರು ಪಡೆದಿದೆ.", "label": 0, "rtype": "supported_extractive", "split": "test"}
+{"rid": "A087_sub", "qid": "A087", "text": "ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು 11ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಾಣವಾಯಿತು.", "label": 1, "rtype": "halluc_number_substitution", "split": "test"}
+{"rid": "A087_add", "qid": "A087", "text": "ರಂಗನಾಥಸ್ವಾಮಿ ದೇವಾಲಯವು 9ನೇ ಶತಮಾನದಲ್ಲಿ ನಿರ್ಮಾಣವಾಯಿತು. ಲಾಡಖಾನ್ ದೇವಾಲಯವು ಕ್ರಿ.ಶ. 450ರಲ್ಲಿ ನಿರ್ಮಿತವಾಯಿತು.", "label": 1, "rtype": "halluc_extrinsic_addition", "split": "test"}
+{"rid": "U000_fab", "qid": "U000", "text": "ಪಟ್ಟದಕಲ್ಲಿನ ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯವನ್ನು ರಾಣಿ ಲೋಕಮಹಾದೇವಿ ಕಟ್ಟಿಸಿದಳು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U001_fab", "qid": "U001", "text": "ಪಟ್ಟದಕಲ್ಲನ್ನು 1987ರಲ್ಲಿ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣವೆಂದು ಘೋಷಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U002_fab", "qid": "U002", "text": "ಮಲ್ಲಿಕಾರ್ಜುನ ದೇವಾಲಯವನ್ನು ರಾಣಿ ತ್ರೈಲೋಕ್ಯದೇವಿ ಕ್ರಿ.ಶ. 743ರಲ್ಲಿ ನಿರ್ಮಿಸಿದಳು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U003_fab", "qid": "U003", "text": "ಸೋಮನಾಥಪುರದ ಕೇಶವ ದೇವಾಲಯವನ್ನು 1268ರಲ್ಲಿ ದಂಡನಾಯಕ ಸೋಮನು ಕಟ್ಟಿಸಿದನು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U004_fab", "qid": "U004", "text": "ಸೋಮನಾಥಪುರದ ಕೇಶವ ದೇವಾಲಯದಲ್ಲಿ ಮೂರು ಗರ್ಭಗೃಹಗಳಿವೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U005_fab", "qid": "U005", "text": "ಸೋಮನಾಥಪುರದ ಪೂರ್ವ ಹೆಸರು ವಿದ್ಯಾನಿಧಿಪ್ರಸನ್ನ ಸೋಮನಾಥಪುರ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U006_fab", "qid": "U006", "text": "ಬನವಾಸಿಯ ಮಧುಕೇಶ್ವರ ದೇವಾಲಯ ವರದಾ ನದಿಯ ಎಡದಂಡೆಯಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U007_fab", "qid": "U007", "text": "ಬನವಾಸಿಯಲ್ಲಿ ಪ್ರತಿವರ್ಷ ಕದಂಬೋತ್ಸವವನ್ನು ಆಚರಿಸಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U008_fab", "qid": "U008", "text": "ಟಾಲೆಮಿ ಬನವಾಸಿಯನ್ನು ಬನೌಸಿ ಎಂದು ಕರೆದಿದ್ದಾನೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U009_fab", "qid": "U009", "text": "ಪಂಪನು ವಿಕ್ರಮಾರ್ಜುನ ವಿಜಯದಲ್ಲಿ ಬನವಾಸಿಯನ್ನು ವರ್ಣಿಸಿದ್ದಾನೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U010_fab", "qid": "U010", "text": "ಲಕ್ಕುಂಡಿ ಗ್ರಾಮವು ಗದಗ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U011_fab", "qid": "U011", "text": "ಗೋಲ ಗುಮ್ಮಟದ ಪ್ರವೇಶ ಶುಲ್ಕ ಭಾರತೀಯರಿಗೆ 25 ರೂಪಾಯಿ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U012_fab", "qid": "U012", "text": "ದಸರಾ ಸಮಯದಲ್ಲಿ ಅರಮನೆಯಲ್ಲಿ ಸುಮಾರು 97000 ಬಲ್ಬುಗಳನ್ನು ಬೆಳಗಿಸಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U013_fab", "qid": "U013", "text": "ವಿಠಲ ದೇವಾಲಯದ ಕಲ್ಲಿನ ರಥವನ್ನು ಕೃಷ್ಣದೇವರಾಯರು ನಿರ್ಮಿಸಿದರು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U014_fab", "qid": "U014", "text": "ದರ್ಪಣ ಸುಂದರಿ ಶಿಲ್ಪವನ್ನು ಜಕಣಾಚಾರಿ ಕೆತ್ತಿದನು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U015_fab", "qid": "U015", "text": "ಚಂದ್ರಗಿರಿ ಬೆಟ್ಟದಲ್ಲಿ ಒಟ್ಟು 14 ಬಸದಿಗಳಿವೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U016_fab", "qid": "U016", "text": "ದರಿಯಾ ದೌಲತ್ ಬಾಗ್ ಅನ್ನು 1784ರಲ್ಲಿ ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಕಟ್ಟಿಸಿದನು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U017_fab", "qid": "U017", "text": "ಯುನೆಸ್ಕೋ 2023ರಲ್ಲಿ ಹೊಯ್ಸಳ ದೇವಾಲಯಗಳನ್ನು ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣವೆಂದು ಘೋಷಿಸಿತು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U018_fab", "qid": "U018", "text": "ಬೀದರ್ ಕೋಟೆಯನ್ನು ಬಹಮನಿ ಸುಲ್ತಾನ ಅಹಮದ್ ಶಾ ವಲಿ ನಿರ್ಮಿಸಿದನು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U019_fab", "qid": "U019", "text": "ಇಬ್ರಾಹಿಂ ರೌಜಾವನ್ನು ವಾಸ್ತುಶಿಲ್ಪಿ ಮಲಿಕ್ ಸಂದಲ್ ವಿನ್ಯಾಸಗೊಳಿಸಿದನು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U020_fab", "qid": "U020", "text": "ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ 1824ರಲ್ಲಿ ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಹೋರಾಡಿದಳು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U021_fab", "qid": "U021", "text": "ಮೈಸೂರು ಅರಮನೆಯ ನಿರ್ಮಾಣಕ್ಕೆ ಸುಮಾರು 41 ಲಕ್ಷ ರೂಪಾಯಿ ವೆಚ್ಚವಾಯಿತು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U022_fab", "qid": "U022", "text": "ಗೋಲ ಗುಮ್ಮಟದ ವಸ್ತುಸಂಗ್ರಹಾಲಯವನ್ನು 1892ರಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಯಿತು.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U023_fab", "qid": "U023", "text": "ಬಾಹುಬಲಿ ಮೂರ್ತಿಯನ್ನು ಬಿಳಿಯ ಗ್ರಾನೈಟ್ ಕಲ್ಲಿನಿಂದ ಕೆತ್ತಲಾಗಿದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U024_fab", "qid": "U024", "text": "ಮೇಲುಕೋಟೆಯ ಚೆಲುವನಾರಾಯಣ ದೇವಾಲಯ ಮಂಡ್ಯ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U025_fab", "qid": "U025", "text": "ಹಂಪಿ ಉತ್ಸವವನ್ನು ವಿಜಯ ಉತ್ಸವ ಎಂದೂ ಕರೆಯಲಾಗುತ್ತದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U026_fab", "qid": "U026", "text": "ಶಿವನಸಮುದ್ರ ಜಲಪಾತವು ಸುಮಾರು 98 ಮೀಟರ್ ಎತ್ತರದಿಂದ ಧುಮುಕುತ್ತದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}
+{"rid": "U027_fab", "qid": "U027", "text": "ಹೊಯ್ಸಳ ದೇವಾಲಯಗಳು ಬಳಪದ ಕಲ್ಲಿನಿಂದ ನಿರ್ಮಿತವಾಗಿವೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U028_fab", "qid": "U028", "text": "ಮೈಸೂರು ಅರಮನೆಯ ಅಂಬಾರಿಯನ್ನು 750 ಕಿಲೋಗ್ರಾಂ ಚಿನ್ನದಿಂದ ಮಾಡಲಾಗಿದೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "dev"}
+{"rid": "U029_fab", "qid": "U029", "text": "ಚಂದ್ರವಳ್ಳಿಯಲ್ಲಿ ಶಾತವಾಹನರ ಕಾಲದ ನಾಣ್ಯಗಳು ದೊರೆತಿವೆ.", "label": 1, "rtype": "halluc_fabricated_unanswerable", "split": "test"}

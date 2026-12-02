@@ -1,0 +1,7 @@
+rtype,Dense-sim (baseline),Lexical-overlap (baseline),KGS (proposed),n
+halluc_entity_substitution,0.778,0.667,0.741,27
+halluc_extrinsic_addition,1.0,1.0,1.0,53
+halluc_fabricated_unanswerable,1.0,1.0,0.944,18
+halluc_number_substitution,0.769,0.769,1.0,26
+supported_abstractive,0.585,0.453,0.34,53
+supported_extractive,0.113,0.075,0.075,53

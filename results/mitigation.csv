@@ -1,0 +1,8 @@
+,delivered,delivered_halluc_rate,halluc_pass_through,supported_retention,delivered_halluc_rate_CI
+S0 vanilla RAG (no gates),230.0,0.539,1.0,1.0,"[0.522, 0.563]"
+S1 reference rule τ=0.55,186.0,0.516,0.774,0.849,"[0.505, 0.532]"
+"S1' reference rule, τ dev-calibrated",73.0,0.507,0.298,0.34,"[0.500, 0.522]"
+S2a answerability gate only,194.0,0.515,0.806,0.887,"[0.505, 0.530]"
+S2b KGS verification only,92.0,0.087,0.065,0.792,"[0.037, 0.141]"
+S2 proposed (gate + KGS),83.0,0.084,0.056,0.717,"[0.034, 0.141]"
+S3 gate + Lexical-overlap verifier,86.0,0.163,0.113,0.679,"[0.101, 0.213]"

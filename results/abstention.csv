@@ -1,0 +1,4 @@
+,correct_abstention,false_abstention,balanced_accuracy,bal_acc_CI
+Reference rule τ=0.55 (as published),0.667,0.151,0.758,"[0.635, 0.880]"
+Reference rule τ=0.703 (dev-calibrated),0.944,0.66,0.642,"[0.561, 0.722]"
+Proposed gate (LR on top-sim + coverage),0.667,0.113,0.777,"[0.651, 0.897]"

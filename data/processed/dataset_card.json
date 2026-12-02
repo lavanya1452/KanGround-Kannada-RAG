@@ -1,0 +1,79 @@
+{
+  "name": "KanGround-QA v1.0",
+  "language": "kn",
+  "licence": "CC BY-SA 4.0 (derived from Kannada Wikipedia)",
+  "n_docs": 10,
+  "n_chunks": 250,
+  "corpus_chars": 90268,
+  "n_questions": 118,
+  "n_answerable": 88,
+  "n_unanswerable": 30,
+  "n_responses": 382,
+  "n_hallucinated": 206,
+  "split_counts": {
+    "dev": 47,
+    "test": 71
+  },
+  "response_types": {
+    "halluc_entity_substitution": 41,
+    "halluc_extrinsic_addition": 88,
+    "halluc_fabricated_unanswerable": 30,
+    "halluc_number_substitution": 47,
+    "supported_abstractive": 88,
+    "supported_extractive": 88
+  },
+  "annotation_problems": [],
+  "sources": [
+    {
+      "title": "ಮೈಸೂರು ಅರಮನೆ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B3%88%E0%B2%B8%E0%B3%82%E0%B2%B0%E0%B3%81_%E0%B2%85%E0%B2%B0%E0%B2%AE%E0%B2%A8%E0%B3%86",
+      "revid": 1360197
+    },
+    {
+      "title": "ಗೋಲ ಗುಮ್ಮಟ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%97%E0%B3%8B%E0%B2%B2_%E0%B2%97%E0%B3%81%E0%B2%AE%E0%B3%8D%E0%B2%AE%E0%B2%9F",
+      "revid": 1439507
+    },
+    {
+      "title": "ಬಾದಾಮಿ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B2%BE%E0%B2%A6%E0%B2%BE%E0%B2%AE%E0%B2%BF",
+      "revid": 1441864
+    },
+    {
+      "title": "ಐಹೊಳೆ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%90%E0%B2%B9%E0%B3%8A%E0%B2%B3%E0%B3%86",
+      "revid": 1372600
+    },
+    {
+      "title": "ಬೇಲೂರು",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B3%87%E0%B2%B2%E0%B3%82%E0%B2%B0%E0%B3%81",
+      "revid": 1375539
+    },
+    {
+      "title": "ಶ್ರವಣಬೆಳಗೊಳ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B2%B5%E0%B2%A3%E0%B2%AC%E0%B3%86%E0%B2%B3%E0%B2%97%E0%B3%8A%E0%B2%B3",
+      "revid": 1371163
+    },
+    {
+      "title": "ಚಿತ್ರದುರ್ಗ ಕೋಟೆ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%A6%E0%B3%81%E0%B2%B0%E0%B3%8D%E0%B2%97_%E0%B2%95%E0%B3%8B%E0%B2%9F%E0%B3%86",
+      "revid": 1346560
+    },
+    {
+      "title": "ಹಳೇಬೀಡು",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%B9%E0%B2%B3%E0%B3%87%E0%B2%AC%E0%B3%80%E0%B2%A1%E0%B3%81",
+      "revid": 1369026
+    },
+    {
+      "title": "ಹಂಪೆ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%B9%E0%B2%82%E0%B2%AA%E0%B3%86",
+      "revid": 1377303
+    },
+    {
+      "title": "ಶ್ರೀರಂಗಪಟ್ಟಣ",
+      "url": "https://kn.wikipedia.org/wiki/%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B2%AA%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%A3",
+      "revid": 1365575
+    }
+  ],
+  "sha1_chunks": "4d77af466188f8f12a5036fd71f15d01104393f2"
+}

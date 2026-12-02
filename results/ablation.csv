@@ -1,0 +1,9 @@
+,AUROC_all,AUROC_all,AUROC_hard,AUROC_hard
+setting,oracle,retrieved,oracle,retrieved
+variant,,,,
+KGS full (λ*),0.973,0.934,0.953,0.89
+Lexical-overlap baseline,0.918,0.892,0.864,0.828
+no fuzzy trigram match (λ=.5),0.968,0.927,0.948,0.884
+"no stem, no fuzzy (λ=.5)",0.961,0.919,0.937,0.873
+λ=0: critical tokens only,0.966,0.915,0.946,0.877
+λ=1: no critical-token term,0.938,0.914,0.892,0.852

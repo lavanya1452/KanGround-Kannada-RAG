@@ -1,0 +1,10 @@
+# --- core (required; the whole notebook runs with these) ---
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+jupyter>=1.0            # to open/run the notebook (not needed for tools/make_notebook.py)
+
+# --- optional: reference-paper encoder (recommended for full reproduction of [1]'s baseline) ---
+# sentence-transformers>=2.7     # pulls torch; enables paraphrase-multilingual-mpnet-base-v2
+# faiss-cpu>=1.7                 # optional; identical results to the NumPy exact search

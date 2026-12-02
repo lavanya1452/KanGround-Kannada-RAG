@@ -1,0 +1,307 @@
+{
+ "encoder_backend": "lsa-charngram(dim=249)",
+ "generator": "extractive",
+ "best_retriever_dev": "dense",
+ "lambda_star": 0.25,
+ "thresholds": {
+  "Dense-sim (baseline)": 0.1287,
+  "Lexical-overlap (baseline)": 0.3333,
+  "KGS (proposed)": 0.2188
+ },
+ "tau_calibrated": 0.7035,
+ "gate_threshold": 0.6364,
+ "retrieval_test": {
+  "bm25-stem": {
+   "R@1": 0.755,
+   "R@3": 0.868,
+   "R@5": 0.887,
+   "MRR": 0.812
+  },
+  "bm25-word": {
+   "R@1": 0.679,
+   "R@3": 0.811,
+   "R@5": 0.849,
+   "MRR": 0.762
+  },
+  "dense": {
+   "R@1": 0.83,
+   "R@3": 0.925,
+   "R@5": 0.943,
+   "MRR": 0.886
+  },
+  "rrf(dense+bm25-stem)": {
+   "R@1": 0.792,
+   "R@3": 0.868,
+   "R@5": 0.943,
+   "MRR": 0.849
+  }
+ },
+ "detection": {
+  "retrieved|all": {
+   "Dense-sim [lsa-charngram] (baseline)": {
+    "AUROC": 0.894,
+    "AUPRC": 0.909,
+    "F1": 0.821,
+    "Precision": 0.752,
+    "Recall": 0.903,
+    "FPR": 0.349,
+    "AUROC_CI": "[0.867, 0.924]"
+   },
+   "Lexical-overlap (baseline)": {
+    "AUROC": 0.892,
+    "AUPRC": 0.882,
+    "F1": 0.835,
+    "Precision": 0.796,
+    "Recall": 0.879,
+    "FPR": 0.264,
+    "AUROC_CI": "[0.861, 0.923]"
+   },
+   "KGS (proposed)": {
+    "AUROC": 0.934,
+    "AUPRC": 0.94,
+    "F1": 0.885,
+    "Precision": 0.841,
+    "Recall": 0.935,
+    "FPR": 0.208,
+    "AUROC_CI": "[0.903, 0.964]"
+   }
+  },
+  "retrieved|hard (no extrinsic additions)": {
+   "Dense-sim [lsa-charngram] (baseline)": {
+    "AUROC": 0.819,
+    "AUPRC": 0.667,
+    "F1": 0.707,
+    "Precision": 0.615,
+    "Recall": 0.831,
+    "FPR": 0.349,
+    "AUROC_CI": "[0.770, 0.871]"
+   },
+   "Lexical-overlap (baseline)": {
+    "AUROC": 0.828,
+    "AUPRC": 0.67,
+    "F1": 0.723,
+    "Precision": 0.667,
+    "Recall": 0.789,
+    "FPR": 0.264,
+    "AUROC_CI": "[0.781, 0.875]"
+   },
+   "KGS (proposed)": {
+    "AUROC": 0.89,
+    "AUPRC": 0.813,
+    "F1": 0.808,
+    "Precision": 0.741,
+    "Recall": 0.887,
+    "FPR": 0.208,
+    "AUROC_CI": "[0.836, 0.940]"
+   }
+  },
+  "oracle|all": {
+   "Dense-sim [lsa-charngram] (baseline)": {
+    "AUROC": 0.912,
+    "AUPRC": 0.927,
+    "F1": 0.83,
+    "Precision": 0.767,
+    "Recall": 0.903,
+    "FPR": 0.321,
+    "AUROC_CI": "[0.900, 0.929]"
+   },
+   "Lexical-overlap (baseline)": {
+    "AUROC": 0.918,
+    "AUPRC": 0.914,
+    "F1": 0.867,
+    "Precision": 0.801,
+    "Recall": 0.944,
+    "FPR": 0.274,
+    "AUROC_CI": "[0.901, 0.936]"
+   },
+   "KGS (proposed)": {
+    "AUROC": 0.973,
+    "AUPRC": 0.977,
+    "F1": 0.926,
+    "Precision": 0.895,
+    "Recall": 0.96,
+    "FPR": 0.132,
+    "AUROC_CI": "[0.955, 0.988]"
+   }
+  },
+  "oracle|hard (no extrinsic additions)": {
+   "Dense-sim [lsa-charngram] (baseline)": {
+    "AUROC": 0.846,
+    "AUPRC": 0.759,
+    "F1": 0.72,
+    "Precision": 0.634,
+    "Recall": 0.831,
+    "FPR": 0.321,
+    "AUROC_CI": "[0.824, 0.879]"
+   },
+   "Lexical-overlap (baseline)": {
+    "AUROC": 0.864,
+    "AUPRC": 0.751,
+    "F1": 0.78,
+    "Precision": 0.688,
+    "Recall": 0.901,
+    "FPR": 0.274,
+    "AUROC_CI": "[0.840, 0.892]"
+   },
+   "KGS (proposed)": {
+    "AUROC": 0.953,
+    "AUPRC": 0.93,
+    "F1": 0.874,
+    "Precision": 0.825,
+    "Recall": 0.93,
+    "FPR": 0.132,
+    "AUROC_CI": "[0.921, 0.980]"
+   }
+  }
+ },
+ "abstention": {
+  "Reference rule τ=0.55 (as published)": {
+   "correct_abstention": 0.667,
+   "false_abstention": 0.151,
+   "balanced_accuracy": 0.758,
+   "bal_acc_CI": "[0.635, 0.880]"
+  },
+  "Reference rule τ=0.703 (dev-calibrated)": {
+   "correct_abstention": 0.944,
+   "false_abstention": 0.66,
+   "balanced_accuracy": 0.642,
+   "bal_acc_CI": "[0.561, 0.722]"
+  },
+  "Proposed gate (LR on top-sim + coverage)": {
+   "correct_abstention": 0.667,
+   "false_abstention": 0.113,
+   "balanced_accuracy": 0.777,
+   "bal_acc_CI": "[0.651, 0.897]"
+  }
+ },
+ "mitigation": {
+  "S0 vanilla RAG (no gates)": {
+   "delivered": 230.0,
+   "delivered_halluc_rate": 0.539,
+   "halluc_pass_through": 1.0,
+   "supported_retention": 1.0,
+   "delivered_halluc_rate_CI": "[0.522, 0.563]"
+  },
+  "S1 reference rule τ=0.55": {
+   "delivered": 186.0,
+   "delivered_halluc_rate": 0.516,
+   "halluc_pass_through": 0.774,
+   "supported_retention": 0.849,
+   "delivered_halluc_rate_CI": "[0.505, 0.532]"
+  },
+  "S1' reference rule, τ dev-calibrated": {
+   "delivered": 73.0,
+   "delivered_halluc_rate": 0.507,
+   "halluc_pass_through": 0.298,
+   "supported_retention": 0.34,
+   "delivered_halluc_rate_CI": "[0.500, 0.522]"
+  },
+  "S2a answerability gate only": {
+   "delivered": 194.0,
+   "delivered_halluc_rate": 0.515,
+   "halluc_pass_through": 0.806,
+   "supported_retention": 0.887,
+   "delivered_halluc_rate_CI": "[0.505, 0.530]"
+  },
+  "S2b KGS verification only": {
+   "delivered": 92.0,
+   "delivered_halluc_rate": 0.087,
+   "halluc_pass_through": 0.065,
+   "supported_retention": 0.792,
+   "delivered_halluc_rate_CI": "[0.037, 0.141]"
+  },
+  "S2 proposed (gate + KGS)": {
+   "delivered": 83.0,
+   "delivered_halluc_rate": 0.084,
+   "halluc_pass_through": 0.056,
+   "supported_retention": 0.717,
+   "delivered_halluc_rate_CI": "[0.034, 0.141]"
+  },
+  "S3 gate + Lexical-overlap verifier": {
+   "delivered": 86.0,
+   "delivered_halluc_rate": 0.163,
+   "halluc_pass_through": 0.113,
+   "supported_retention": 0.679,
+   "delivered_halluc_rate_CI": "[0.101, 0.213]"
+  }
+ },
+ "dataset": {
+  "name": "KanGround-QA v1.0",
+  "language": "kn",
+  "licence": "CC BY-SA 4.0 (derived from Kannada Wikipedia)",
+  "n_docs": 10,
+  "n_chunks": 250,
+  "corpus_chars": 90268,
+  "n_questions": 118,
+  "n_answerable": 88,
+  "n_unanswerable": 30,
+  "n_responses": 382,
+  "n_hallucinated": 206,
+  "split_counts": {
+   "dev": 47,
+   "test": 71
+  },
+  "response_types": {
+   "halluc_entity_substitution": 41,
+   "halluc_extrinsic_addition": 88,
+   "halluc_fabricated_unanswerable": 30,
+   "halluc_number_substitution": 47,
+   "supported_abstractive": 88,
+   "supported_extractive": 88
+  },
+  "annotation_problems": [],
+  "sources": [
+   {
+    "title": "ಮೈಸೂರು ಅರಮನೆ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B3%88%E0%B2%B8%E0%B3%82%E0%B2%B0%E0%B3%81_%E0%B2%85%E0%B2%B0%E0%B2%AE%E0%B2%A8%E0%B3%86",
+    "revid": 1360197
+   },
+   {
+    "title": "ಗೋಲ ಗುಮ್ಮಟ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%97%E0%B3%8B%E0%B2%B2_%E0%B2%97%E0%B3%81%E0%B2%AE%E0%B3%8D%E0%B2%AE%E0%B2%9F",
+    "revid": 1439507
+   },
+   {
+    "title": "ಬಾದಾಮಿ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B2%BE%E0%B2%A6%E0%B2%BE%E0%B2%AE%E0%B2%BF",
+    "revid": 1441864
+   },
+   {
+    "title": "ಐಹೊಳೆ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%90%E0%B2%B9%E0%B3%8A%E0%B2%B3%E0%B3%86",
+    "revid": 1372600
+   },
+   {
+    "title": "ಬೇಲೂರು",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B3%87%E0%B2%B2%E0%B3%82%E0%B2%B0%E0%B3%81",
+    "revid": 1375539
+   },
+   {
+    "title": "ಶ್ರವಣಬೆಳಗೊಳ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B2%B5%E0%B2%A3%E0%B2%AC%E0%B3%86%E0%B2%B3%E0%B2%97%E0%B3%8A%E0%B2%B3",
+    "revid": 1371163
+   },
+   {
+    "title": "ಚಿತ್ರದುರ್ಗ ಕೋಟೆ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%A6%E0%B3%81%E0%B2%B0%E0%B3%8D%E0%B2%97_%E0%B2%95%E0%B3%8B%E0%B2%9F%E0%B3%86",
+    "revid": 1346560
+   },
+   {
+    "title": "ಹಳೇಬೀಡು",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%B9%E0%B2%B3%E0%B3%87%E0%B2%AC%E0%B3%80%E0%B2%A1%E0%B3%81",
+    "revid": 1369026
+   },
+   {
+    "title": "ಹಂಪೆ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%B9%E0%B2%82%E0%B2%AA%E0%B3%86",
+    "revid": 1377303
+   },
+   {
+    "title": "ಶ್ರೀರಂಗಪಟ್ಟಣ",
+    "url": "https://kn.wikipedia.org/wiki/%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%B0%E0%B2%82%E0%B2%97%E0%B2%AA%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%A3",
+    "revid": 1365575
+   }
+  ],
+  "sha1_chunks": "4d77af466188f8f12a5036fd71f15d01104393f2"
+ }
+}
